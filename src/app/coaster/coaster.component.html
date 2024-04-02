@@ -12,7 +12,7 @@
             >...</span
           >
           <span class="text-xs text-primary-light uppercase">{{
-            category
+            data.category
           }}</span>
         </h2>
         <img
@@ -22,9 +22,9 @@
         />
       </header>
       <main class="py-4 text-xs text-white">
-        <p>{{ question }}</p>
+        <p>{{ data.question }}</p>
         <ol class="answers mt-2 ml-4">
-          <li *ngFor="let answer of answers" class="marker:font-extrabold">{{ answer }}</li>
+          <li *ngFor="let answer of data.answers" class="marker:font-extrabold">{{ answer }}</li>
         </ol>
       </main>
     </div>

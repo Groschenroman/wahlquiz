@@ -1,5 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component, Input } from '@angular/core';
+import { ICoaster } from '../coaster.interface';
 
 @Component({
   selector: 'app-coaster',
@@ -10,7 +11,5 @@ import { Component, Input } from '@angular/core';
 })
 export class CoasterComponent {
   @Input() questionNumber!: number;
-  @Input() category!: string;
-  @Input() question!: string;
-  @Input() answers!: string[];
+  @Input() data!: ICoaster;
 }
