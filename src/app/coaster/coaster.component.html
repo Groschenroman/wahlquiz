@@ -1,0 +1,32 @@
+<article class="rounded-xl p-2 bg-white shadow-md aspect-square">
+  <div class="rounded-lg h-full bg-primary p-1">
+    <div
+      class="rounded-lg h-full border-[3px] border-dotted border-primary-light p-2"
+    >
+      <header class="flex items-center justify-between">
+        <h2 class="flex flex-col leading-none">
+          <span class="uppercase text-white text-base">Frage {{ questionNumber }}</span>
+          <span
+            class="text-2xl text-primary-light -mt-4"
+            aria-hidden="true"
+            >...</span
+          >
+          <span class="text-xs text-primary-light uppercase">{{
+            category
+          }}</span>
+        </h2>
+        <img
+          src="/assets/wahlquiz-2024-logo-small.png"
+          alt="Wahlquiz 2024 Logo"
+          class="max-h-12 row-span-3"
+        />
+      </header>
+      <main class="py-4 text-xs text-white">
+        <p>{{ question }}</p>
+        <ol class="answers mt-2 ml-4">
+          <li *ngFor="let answer of answers" class="marker:font-extrabold">{{ answer }}</li>
+        </ol>
+      </main>
+    </div>
+  </div>
+</article>

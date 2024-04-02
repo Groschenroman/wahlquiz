@@ -4,8 +4,11 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        primary: '#11668f'
-      }
+        primary: {
+          DEFAULT: '#11668f',
+          light: '#8cc9ef'
+        },
+      },
     },
   },
   plugins: [],

@@ -1,33 +1,44 @@
-<header class="max-h-fit py-3 flex items-center justify-center">
+<header class="max-h-fit px-5 py-3 flex items-center justify-center">
   <a href="/" target="_self" alt="Zur Wahlquiz 2024 Startseite">
     <h1
       class="inline-flex justify-center text-center flex-col uppercase text-primary leading-none"
     >
-    <span class="inline-flex justify-center items-center text-2xl font-black">
-      <span class="sr-only select-none">Wahlquiz 2024</span>
-      <span aria-hidden="true">Wahl</span
-      ><img
-        src="/assets/wahlquiz-2024-logo-web.png"
-        alt="Wahlquiz 2024 Logo"
-        id="logo-header"
-        class="max-h-12 px-2"
-      /><span aria-hidden="true">Quiz</span>
-    </span>
-    <span class="mt-1 ml-3">2024</span>
+      <span class="inline-flex justify-center items-center text-2xl font-black">
+        <span class="sr-only select-none">Wahlquiz 2024</span>
+        <span aria-hidden="true">Wahl</span
+        ><img
+          src="/assets/wahlquiz-2024-logo-web.png"
+          alt="Wahlquiz 2024 Logo"
+          id="logo-header"
+          class="max-h-12 px-2"
+        /><span aria-hidden="true">Quiz</span>
+      </span>
+      <span class="mt-1 ml-3">2024</span>
     </h1>
   </a>
 </header>
 
-<main>
+<main class="px-5">
+  <app-coaster
+    [questionNumber]="1"
+    [category]="'Rente'"
+    [question]="
+      'Wenn man 45 Jahre lang arbeiten muss, um die volle Rente zu erhalten – wie alt ist man dann im Schnitt, wenn die Rente beginnt?'
+    "
+    [answers]="['59', '67', '70', '84']"
+  ></app-coaster>
   <router-outlet />
 </main>
 
-<footer class="max-h-10 flex flex-col justify-center items-center text-sm text-primary">
+<footer
+  class="max-h-max p-5 flex flex-col justify-center items-center text-sm text-primary"
+>
   Ein Kneipenquiz von&nbsp;<a
     href="https://werhatdergibt.org/impressum-datenschutz/"
     class="hover:text-white uppercase"
     >Wer hat der gibt</a
-  ><span class="hidden sm:inline-block">&nbsp;&vert;&nbsp;</span><a
+  ><span class="hidden sm:inline-block">&nbsp;&vert;&nbsp;</span
+  ><a
     href="https://werhatdergibt.org/impressum-datenschutz/"
     class="hover:text-white hover:no-underline font-thin underline"
     >Impressum</a
