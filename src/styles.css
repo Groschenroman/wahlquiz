@@ -1,3 +1,15 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  *::selection {
+    @apply bg-primary;
+    @apply text-white;
+  }
+  body {
+    @apply bg-[#e3b169];
+    background-image: url('/assets/bg-wood-floor.png');
+    @apply bg-repeat;
+  }
+}
