@@ -14,4 +14,10 @@ export class CoasterComponent {
   @Input() data!: ICoaster;
 
   public showBackSide = false;
+
+  public copyUrl(questionNumber: number): void {
+    const url = window.location.href + `/frage/${questionNumber}`;
+    navigator.clipboard.writeText(url);
+    alert('Der Link zu diesem Bierdeckel wurde in die Zwischenablage kopiert!');
+  }
 }

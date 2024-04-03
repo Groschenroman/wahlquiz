@@ -3,4 +3,6 @@ export interface ICoaster {
   question: string;
   answers: string[];
   correctAnswer: string;
+  answerText: string;
+  sourceLinks: string[];
 }

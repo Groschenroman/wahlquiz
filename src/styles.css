@@ -9,7 +9,7 @@
     @apply bg-primary;
     @apply text-white;
   }
-  h1, h2 {
+  h1, h2, h3 {
     font-family: Dangrek, system-ui, sans-serif;
   }
   body {
