@@ -18,6 +18,7 @@ export class AppComponent {
       question:
         'Wenn man 45 Jahre lang arbeiten muss, um die volle Rente zu erhalten – wie alt ist man dann im Schnitt, wenn die Rente beginnt?',
       answers: ['70', '65', '67', '68'],
+      correctAnswer: 'C',
     },
   ];
 }

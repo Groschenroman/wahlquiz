@@ -1,32 +1,93 @@
-<article class="rounded-xl p-2 bg-white shadow-md aspect-square">
-  <div class="rounded-lg h-full bg-primary p-1">
+<article class="scene flex flex-col items-center aspect-square">
+  <div
+    [class.is-flipped]="showBackSide === true"
+    class="coaster relative w-full h-full transition-transform duration-500 aspect-square"
+  >
+    <!-- Coaster front side -->
     <div
-      class="rounded-lg h-full border-[3px] border-dotted border-primary-light p-2"
+      class="coaster__face coaster__face--front absolute w-full h-full rounded-xl p-2 bg-white shadow-md aspect-square"
     >
-      <header class="flex items-center justify-between">
-        <h2 class="flex flex-col leading-none">
-          <span class="uppercase text-white text-base">Frage {{ questionNumber }}</span>
-          <span
-            class="text-2xl text-primary-light -mt-4"
-            aria-hidden="true"
-            >...</span
-          >
-          <span class="text-xs text-primary-light uppercase">{{
-            data.category
-          }}</span>
-        </h2>
-        <img
-          src="/assets/wahlquiz-2024-logo-small.png"
-          alt="Wahlquiz 2024 Logo"
-          class="max-h-12 row-span-3"
-        />
-      </header>
-      <main class="py-4 text-xs text-white">
-        <p>{{ data.question }}</p>
-        <ol class="answers mt-2 ml-4">
-          <li *ngFor="let answer of data.answers" class="marker:font-extrabold">{{ answer }}</li>
-        </ol>
-      </main>
+      <div class="rounded-lg h-full bg-primary p-1">
+        <div
+          class="rounded-lg h-full border-[3px] border-dotted border-primary-light p-2"
+        >
+          <header class="flex items-center justify-between">
+            <h2 class="flex flex-col leading-none">
+              <span class="uppercase text-white text-base"
+                >Frage {{ questionNumber }}</span
+              >
+              <span class="text-2xl text-primary-light -mt-4" aria-hidden="true"
+                >...</span
+              >
+              <span class="text-xs text-primary-light uppercase">{{
+                data.category
+              }}</span>
+            </h2>
+            <img
+              src="/assets/wahlquiz-2024-logo-small.png"
+              alt="Wahlquiz 2024 Logo"
+              class="max-h-12 row-span-3"
+            />
+          </header>
+          <main class="py-4 text-xs text-white">
+            <p>{{ data.question }}</p>
+            <ol class="answers mt-2 ml-4">
+              <li
+                *ngFor="let answer of data.answers"
+                class="marker:font-extrabold"
+              >
+                {{ answer }}
+              </li>
+            </ol>
+          </main>
+        </div>
+      </div>
     </div>
+
+    <!-- Coaster back side -->
+    <div
+      class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 bg-primary shadow-md aspect-square"
+    >
+      <div class="bg-white rounded-lg h-full p-1">
+        <div
+          class="rounded-lg h-full p-2"
+        >
+          <header class="flex items-center justify-between">
+            <img
+              src="/assets/wahlquiz-2024-logo-small.png"
+              alt="Wahlquiz 2024 Logo"
+              class="max-h-12 row-span-3 mr-4"
+            />
+            <h2 class="flex flex-col leading-none w-full">
+              <span class="uppercase text-primary text-base font-sans"
+                >Antwort {{ questionNumber }}</span
+              >
+              <span class="text-2xl text-primary -mt-4" aria-hidden="true"
+                >......</span
+              >
+              <span class="text-xs text-primary uppercase">Richtig:&nbsp;<span class="font-sans">{{ data.correctAnswer }}</span></span>
+            </h2>
+          </header>
+          <main class="py-4 text-xs text-white">
+            <p>{{ data.question }}</p>
+            <ol class="answers mt-2 ml-4">
+              <li
+                *ngFor="let answer of data.answers"
+                class="marker:font-extrabold"
+              >
+                {{ answer }}
+              </li>
+            </ol>
+          </main>
+        </div>
+      </div>
+    </div>
+
   </div>
+  <button
+    (click)="showBackSide = !showBackSide"
+    class="rounded-b-md bg-primary text-white text-xs py-1 px-2 hover:bg-primary-light hover:text-primary"
+  >
+    Deckel umdrehen
+  </button>
 </article>

@@ -1,3 +1,20 @@
 .answers {
   list-style-type: upper-alpha;
 }
+
+/**
+ * 3D Flip Card animation
+*/
+.scene {
+  perspective: 600px;
+}
+.coaster {
+  transform-style: preserve-3d;
+}
+.coaster__face {
+  backface-visibility: hidden;
+}
+.coaster__face--back,
+.coaster.is-flipped {
+  transform: rotateY(180deg);
+}

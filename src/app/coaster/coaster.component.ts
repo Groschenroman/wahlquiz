@@ -12,4 +12,6 @@ import { ICoaster } from '../coaster.interface';
 export class CoasterComponent {
   @Input() questionNumber!: number;
   @Input() data!: ICoaster;
+
+  public showBackSide = false;
 }

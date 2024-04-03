@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css?family=Dangrek');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -6,6 +8,9 @@
   *::selection {
     @apply bg-primary;
     @apply text-white;
+  }
+  h1, h2 {
+    font-family: Dangrek, system-ui, sans-serif;
   }
   body {
     @apply bg-[#e3b169];
