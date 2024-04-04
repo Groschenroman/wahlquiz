@@ -14,7 +14,16 @@
   }
   body {
     @apply bg-[#e3b169];
-    background-image: url('/assets/bg-wood-floor.png');
     @apply bg-repeat;
+  }
+  @media screen and (max-width: 479px) {
+    body {
+      background-image: url('/assets/bg-wood-floor-400.png');
+    }
+  }
+  @media screen and (min-width: 480px) {
+    body {
+      background-image: url('/assets/bg-wood-floor-800.png');
+    }
   }
 }
