@@ -1,6 +1,12 @@
 .answers {
   list-style-type: upper-alpha;
 }
+.logo-badge {
+  @apply h-[20vw] max-h-[20vw] w-[20vw] max-w-[20vw];
+  @apply sm:h-[10vw] sm:max-h-[10vw] sm:w-[10vw] sm:max-w-[10vw];
+  @apply lg:h-[7.5vw] lg:max-h-[7.5vw] lg:w-[7.5vw] lg:max-w-[7.5vw];
+  @apply xl:h-[5vw] xl:max-h-[5vw] xl:w-[5vw] xl:max-w-[5vw];
+}
 
 /**
  * 3D Flip Card animation
@@ -11,8 +17,6 @@
 .coaster {
   transform-style: preserve-3d;
   @apply block;
-  @apply max-w-[85vw];
-  @apply max-h-[85vw];
 }
 .coaster__face {
   backface-visibility: hidden;

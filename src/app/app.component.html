@@ -18,7 +18,7 @@
   </a>
 </header>
 
-<main class="min-h-max px-4 xs:px-5">
+<main class="min-h-max grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 sm:grid-rows-5 xl:grid-rows-3 3xl:grid-rows-2 sm:gap-4 px-4 xs:px-5">
   <app-coaster
     *ngFor="let coaster of coasters; let i = index"
     [questionNumber]="i + 1"

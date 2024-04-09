@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css?family=Dangrek');
+@import url("https://fonts.googleapis.com/css?family=Dangrek");
 
 @tailwind base;
 @tailwind components;
@@ -9,21 +9,24 @@
     @apply bg-primary;
     @apply text-white;
   }
-  h1, h2, h3 {
+  h1,
+  h2,
+  h3 {
     font-family: Dangrek, system-ui, sans-serif;
   }
   body {
+    --division-factor: 1;
     @apply bg-[#e3b169];
     @apply bg-repeat;
   }
   @media screen and (max-width: 479px) {
     body {
-      background-image: url('/assets/bg-wood-floor-400.png');
+      background-image: url("/assets/bg-wood-floor-400.png");
     }
   }
-  @media screen and (min-width: 480px) {
+  @screen xs {
     body {
-      background-image: url('/assets/bg-wood-floor-800.png');
+      background-image: url("/assets/bg-wood-floor-800.png");
     }
   }
   p {

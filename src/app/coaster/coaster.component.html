@@ -1,50 +1,50 @@
 <article class="scene block max-w-full relative">
   <button
     (click)="showBackSide = !showBackSide"
-    class="absolute top-full left-1/2 -translate-x-1/2 min-h-8 rounded-b-md bg-primary text-white text-xs text-right py-1 px-2 hover:bg-primary-light hover:text-primary"
+    class="absolute top-full left-1/2 -translate-x-1/2 min-h-8 rounded-b-md bg-primary text-white text-xs xs:max-sm:text-base md:max-lg:text-base text-right py-1 px-2 hover:bg-primary-light hover:text-primary"
   >
     Umdrehen
   </button>
 
   <div
     [class.is-flipped]="showBackSide === true"
-    class="coaster relative w-full h-full transition-transform duration-500 aspect-square mb-10"
+    class="coaster relative w-full h-full transition-transform duration-500 aspect-square mb-10 xs:max-sm:mb-12 md:max-lg:mb-12"
   >
     <!-- Coaster front side -->
     <div
-      class="coaster__face coaster__face--front absolute w-full h-full rounded-xl p-2 bg-white shadow-md aspect-square"
+      class="coaster__face coaster__face--front absolute w-full h-full rounded-xl bg-white p-2 xs:max-sm:p-3 md:max-lg:p-3 shadow-md aspect-square"
     >
       <div class="rounded-lg h-full bg-primary p-2">
         <div
-          class="rounded-lg h-full border-4 border-dotted border-primary-light p-2"
+          class="rounded-lg h-full border-4 border-dotted border-primary-light p-2 xs:max-sm:p-3 md:max-lg:p-3 md:max-lg:pt-2"
         >
           <header class="flex items-center justify-between">
             <h2 class="flex flex-col leading-none">
-              <span class="uppercase text-white text-4xl"
+              <span class="uppercase text-white text-4xl xs:max-sm:text-6xl md:max-lg:text-5xl lg:text-5xl xl:max-2xl:text-4xl"
                 >Frage {{ questionNumber }}</span
               >
-              <span class="text-3xl text-primary-light -mt-5" aria-hidden="true"
+              <span class="text-3xl xs:max-sm:text-4xl md:max-lg:text-4xl leading-none text-primary-light -mt-5" aria-hidden="true"
                 >...</span
               >
               <span
-                class="text-sm leading-none text-primary-light uppercase"
+                class="text-sm xs:max-sm:text-xl md:max-lg:text-base lg:text-xl xl:max-2xl:text-base leading-none text-primary-light uppercase"
                 >{{ data.category }}</span
               >
             </h2>
             <img
               src="/assets/wahlquiz-2024-logo-small.png"
               alt="Wahlquiz 2024 Logo"
-              class="h-[20vw] max-h-[20vw] w-[20vw] max-w-[20vw] row-span-3"
+              class="logo-badge row-span-3"
             />
           </header>
-          <main class="py-2 text-xs text-white">
+          <main class="py-2 xs:max-sm:py-4 md:max-lg:py-2 text-xs xs:max-sm:text-base md:max-lg:text-sm xs:max-sm:leading-snug md:max-lg:leading-snug lg:leading-normal text-white">
             <p [innerHTML]="data.question"></p>
-            <ol class="answers mt-1 ml-4">
+            <ol class="answers mt-1 xs:max-sm:mt-2 md:max-lg:mt-2 ml-4 xs:max-sm:ml-5 md:max-lg:ml-5 xs:max-sm:leading-relaxed md:max-lg:leading-relaxed">
               <li
                 *ngFor="let answer of data.answers"
+                [innerHTML]="answer"
                 class="marker:font-extrabold"
               >
-                {{ answer }}
               </li>
             </ol>
           </main>
@@ -74,45 +74,45 @@
 
     <!-- Coaster back side -->
     <div
-      class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 bg-primary shadow-md aspect-square"
+      class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 xs:max-sm: md:max-lg:max-sm:p-3 bg-primary shadow-md aspect-square"
     >
-      <div class="bg-white rounded-lg h-full p-1">
-        <div class="rounded-lg h-full p-2 pt-0">
+      <div class="bg-white rounded-lg h-full p-2">
+        <div class="rounded-lg h-full p-2 pt-0 xs:max-sm:pt-2 md:max-lg:pt-2 2xl:max-3xl:pt-1">
           <header class="flex items-center justify-between">
             <img
               src="/assets/wahlquiz-2024-logo-small.png"
               alt="Wahlquiz 2024 Logo"
-              class="h-[20vw] max-h-[20vw] w-[20vw] max-w-[20vw] row-span-3 mr-4"
+              class="logo-badge row-span-3 mr-4"
             />
             <h2 class="flex flex-col leading-none w-full">
-              <span class="uppercase text-primary text-2xl font-sans"
+              <span class="uppercase text-primary text-2xl xs:max-sm:text-5xl md:max-lg:text-4xl lg:text-3xl xl:max-2xl:text-2xl 2xl:max-3xl:text-4xl"
                 >Antwort {{ questionNumber }}</span
               >
-              <span class="text-2xl text-primary -mt-4" aria-hidden="true"
+              <span class="text-2xl xs:max-sm:text-3xl md:max-lg:text-3xl 2xl:max-3xl:text-3xl text-primary -mt-4" aria-hidden="true"
                 >......</span
               >
-              <span class="text-base leading-none text-primary uppercase"
+              <span class="text-base xs:max-sm:text-xl md:max-lg:text-xl lg:text-lg xl:max-2xl:text-base 2xl:max-3xl:text-lg leading-none text-primary uppercase"
                 >Richtig:&nbsp;<span class="font-sans">{{
                   data.correctAnswer
                 }}</span></span
               >
             </h2>
           </header>
-          <main class="py-2 text-xs text-primary">
+          <main class="py-2 xs:max-sm:py-4 md:max-lg:py-3 lg:py-2 2xl:max-3xl:py-2 text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-sm xl:max-2xl:text-xs 2xl:max-3xl:text-base lg:leading-snug text-primary">
             <p [innerHTML]="data.answerText"></p>
           </main>
-          <footer class="flex items-center">
-            <h3 class="text-sm text-primary">Glaubst Du nicht?</h3>
+          <footer class="flex items-baseline">
+            <h3 class="text-sm xs:max-sm:text-xl md:max-lg:text-lg lg:text-base text-primary">Glaubst Du nicht?</h3>
             <ul class="flex flex-wrap items-center">
               <li
                 *ngFor="let srcLink of data.sourceLinks; let i = index"
-                class="mt-1 mr-2"
+                class="mt-1 xs:max-sm:mt-2 md:max-lg:mt-1 mr-2"
               >
                 <a
                   [href]="srcLink"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="block rounded-full bg-primary hover:bg-primary-light text-white text-2xs leading-none pl-1.5 pr-2 pt-1.5 pb-1 ml-1"
+                  class="block rounded-full bg-primary hover:bg-primary-light text-white text-2xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm leading-none pl-1.5 pr-2 xs:max-sm:pr-3 md:max-lg:pr-3 pt-1.5 xs:max-sm:pt-1 md:max-lg:pt-1 lg:pt-0.5 pb-1 ml-1 xs:max-sm:ml-2 md:max-lg:ml-2"
                   ><svg
                     xmlns="http://www.w3.org/2000/svg"
                     xml:space="preserve"

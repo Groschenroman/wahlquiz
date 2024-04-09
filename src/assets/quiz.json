@@ -12,7 +12,7 @@
     "question": "Mit welcher Partei an der Regierung hätten die Reichen noch mehr Netto vom Brutto?",
     "answers": ["CDU", "FDP", "AfD"],
     "correctAnswer": "A, B und C",
-    "answerText": "Tatsächlich würden die Reichen bei allen drei Parteien besonders profitieren – am meisten bei der AfD. Wer heute 300.000€ im Jahr verdient, erhält von der AfD obendrein ein Steuergeschenk in Höhe von 42.000€. Ein Ehepaar mit zwei Kindern und 40.000€ Jahreseinkommen hätte dagegen nur 20€ mehr.",
+    "answerText": "Tatsächlich würden die Reichen bei allen drei Parteien besonders profitieren – am meisten bei der AfD. Wer heute 300.000€ im Jahr verdient, erhält von der AfD oben&shy;drein ein Steuergeschenk in Höhe von 42.000€. Ein Ehepaar mit zwei Kindern und 40.000€ Jahreseinkommen hätte dagegen nur 20€ mehr.",
     "sourceLinks": [
       "https://www.zew.de/fileadmin/FTP/ZEWKurzexpertisen/ZEW_Kurzexpertise2105.pdf"
     ]
@@ -22,7 +22,7 @@
     "question": "Bei den Bauernprotesten fordern Landwirte mehr Unterstützung. Welche Partei will die Subventionen für Landwirtschaft stärken?",
     "answers": ["Die Grünen", "Die AfD", "Die FDP", "Keine der Parteien"],
     "correctAnswer": "D",
-    "answerText": "Zwar schreibt die AfD in ihrem \"Sofortpogramm für die Landwirtschaft\", dass sie mehr staatliche Hilfen für Landwirtschaft will, aber in ihrem Grundsatzprogramm steht das Gegenteil: \"Die AfD lehnt Subventionen generell ab\". Das Kapitel für Landwirtschaft lautet: \"Weniger Subventionen, mehr Wettbewerb\"",
+    "answerText": "Zwar schreibt die AfD in ihrem \"Sofort&shy;pogramm für die Land&shy;wirt&shy;schaft\", dass sie mehr staat&shy;liche Hilfen für Land&shy;wirt&shy;schaft will, aber in ihrem Grund&shy;satz&shy;pro&shy;gramm steht das Gegen&shy;teil: \"Die AfD lehnt Sub&shy;ven&shy;tionen generell ab\". Das Kapitel für Land&shy;wirt&shy;schaft lautet: \"We&shy;ni&shy;ger Sub&shy;ven&shy;tionen, mehr Wett&shy;be&shy;werb\"",
     "sourceLinks": [
       "https://www.ndr.de/nachrichten/niedersachsen/Agrarpolitik-Wie-widerspruechlich-agiert-die-AfD,afd3118.html"
     ]
@@ -32,7 +32,7 @@
     "question": "In Deutschland gibt es eine Steuer, die aber nicht erhoben wird. Welche?",
     "answers": ["Tabaksteuer", "Vermögenssteuer", "Glücksspielsteuer", "Maut"],
     "correctAnswer": "B",
-    "answerText": "Die Vermögenssteuer galt Jahrzehnte, wird aber seit 1997 nicht mehr erhoben - zur Freude der etwa 1 Mio. Millionäre, die bereits ein Drittel des deutschen Gesamtvermögens bei sich horten. Der Staat verzichtet auf Einnahmen von 20 Milliarden Euro pro Jahr, nur weil die FDP das so will. Und die CDU. Und die AfD.",
+    "answerText": "Die Vermögenssteuer galt Jahrzehnte, wird aber seit 1997 nicht mehr erhoben - zur Freude der etwa 1 Mio. Millionäre, die bereits ein Drittel des deutschen Ge&shy;samt&shy;ver&shy;mögens bei sich horten. Der Staat verzichtet auf Einnahmen von 20 Milliarden Euro pro Jahr, nur weil die FDP das so will. Und die CDU. Und die AfD.",
     "sourceLinks": [
       "https://www.mdr.de/nachrichten/deutschland/politik/vermoegen-steuer-keine-mehrheit-100.html"
     ]
@@ -71,8 +71,8 @@
     "category": "Familie & Beruf",
     "question": "\"Vereinbarkeit von Familie und Beruf\" sowie \"gleicher Lohn für gleiche Arbeit\" sind…",
     "answers": [
-      "Leitsätze aus DDR-Zeiten",
-      "Gleichstellungsprinzipien aus dem Grundgesetz",
+      "SED-Leitsätze aus DDR-Zeiten",
+      "Gleichstellungsprinzipien, die sich aus dem Grundgesetz ergeben",
       "Bekenntnisse aus dem Buch von Annalena Baerbock"
     ],
     "correctAnswer": "B",
