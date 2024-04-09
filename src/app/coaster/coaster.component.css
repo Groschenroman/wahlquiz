@@ -10,6 +10,9 @@
 }
 .coaster {
   transform-style: preserve-3d;
+  @apply block;
+  @apply max-w-[85vw];
+  @apply max-h-[85vw];
 }
 .coaster__face {
   backface-visibility: hidden;

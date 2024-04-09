@@ -18,7 +18,7 @@
   </a>
 </header>
 
-<main class="min-h-[66vh] px-4 xs:px-5">
+<main class="min-h-max px-4 xs:px-5">
   <app-coaster
     *ngFor="let coaster of coasters; let i = index"
     [questionNumber]="i + 1"
@@ -28,16 +28,14 @@
 </main>
 
 <footer
-  class="max-h-max p-5 flex flex-col justify-center items-center text-sm text-primary"
+  class="max-h-max p-5 flex flex-col justify-center items-center text-center text-sm text-primary"
 >
-  Ein Kneipenquiz von&nbsp;<a
-    href="https://werhatdergibt.org/impressum-datenschutz/"
-    class="hover:text-white uppercase"
-    >Wer hat der gibt</a
-  ><span class="hidden sm:inline-block">&nbsp;&vert;&nbsp;</span
-  ><a
-    href="https://werhatdergibt.org/impressum-datenschutz/"
-    class="hover:text-white hover:no-underline underline font-thin text-xs"
-    >Impressum</a
-  >
+  <p>Ein Kneipenquiz zum Wahljahr 2024</p>
+  <h4 class="text-xs mt-4 mb-1">Impressum</h4>
+  <address class="text-2xs leading-3">
+    Ruben Z. Baerwald<br />
+    c/o K-Fetisch<br />
+    Wildenbruchstraße 86<br />
+    12045 Berlin
+  </address>
 </footer>

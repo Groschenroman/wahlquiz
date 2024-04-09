@@ -1,0 +1,122 @@
+[
+  {
+    "category": "Rente",
+    "question": "Wenn man 45 Jahre lang arbeiten muss, um die volle Rente zu erhalten – wie alt ist man dann im Schnitt, wenn die Rente beginnt?",
+    "answers": ["61", "67", "70", "79"],
+    "correctAnswer": "C",
+    "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine Ausbildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.",
+    "sourceLinks": ["dgb.de/themen/++co++f8cf4d0e-25d2-11e7-a32a-525400e5a74a"]
+  },
+  {
+    "category": "Steuern",
+    "question": "Mit welcher Partei an der Regierung hätten die Reichen noch mehr Netto vom Brutto?",
+    "answers": ["CDU", "FDP", "AfD"],
+    "correctAnswer": "A, B und C",
+    "answerText": "Tatsächlich würden die Reichen bei allen drei Parteien besonders profitieren – am meisten bei der AfD. Wer heute 300.000€ im Jahr verdient, erhält von der AfD obendrein ein Steuergeschenk in Höhe von 42.000€. Ein Ehepaar mit zwei Kindern und 40.000€ Jahreseinkommen hätte dagegen nur 20€ mehr.",
+    "sourceLinks": [
+      "https://www.zew.de/fileadmin/FTP/ZEWKurzexpertisen/ZEW_Kurzexpertise2105.pdf"
+    ]
+  },
+  {
+    "category": "Landwirtschaft",
+    "question": "Bei den Bauernprotesten fordern Landwirte mehr Unterstützung. Welche Partei will die Subventionen für Landwirtschaft stärken?",
+    "answers": ["Die Grünen", "Die AfD", "Die FDP", "Keine der Parteien"],
+    "correctAnswer": "D",
+    "answerText": "Zwar schreibt die AfD in ihrem \"Sofortpogramm für die Landwirtschaft\", dass sie mehr staatliche Hilfen für Landwirtschaft will, aber in ihrem Grundsatzprogramm steht das Gegenteil: \"Die AfD lehnt Subventionen generell ab\". Das Kapitel für Landwirtschaft lautet: \"Weniger Subventionen, mehr Wettbewerb\"",
+    "sourceLinks": [
+      "https://www.ndr.de/nachrichten/niedersachsen/Agrarpolitik-Wie-widerspruechlich-agiert-die-AfD,afd3118.html"
+    ]
+  },
+  {
+    "category": "Steuern",
+    "question": "In Deutschland gibt es eine Steuer, die aber nicht erhoben wird. Welche?",
+    "answers": ["Tabaksteuer", "Vermögenssteuer", "Glücksspielsteuer", "Maut"],
+    "correctAnswer": "B",
+    "answerText": "Die Vermögenssteuer galt Jahrzehnte, wird aber seit 1997 nicht mehr erhoben - zur Freude der etwa 1 Mio. Millionäre, die bereits ein Drittel des deutschen Gesamtvermögens bei sich horten. Der Staat verzichtet auf Einnahmen von 20 Milliarden Euro pro Jahr, nur weil die FDP das so will. Und die CDU. Und die AfD.",
+    "sourceLinks": [
+      "https://www.mdr.de/nachrichten/deutschland/politik/vermoegen-steuer-keine-mehrheit-100.html"
+    ]
+  },
+  {
+    "category": "Mieten",
+    "question": "Die Mieten steigen deutschlandweit dramatisch an - und die Politik hat kaum Ideen. Drei Parteien lehnen die Mietpreisbremse ab. Welche?",
+    "answers": [
+      "FDP, SPD und Grüne",
+      "Union, FDP und AfD",
+      "SPD, Union und FDP",
+      "SPD, Grüne und Linke"
+    ],
+    "correctAnswer": "B",
+    "answerText": "Union, FDP und AfD lehnen Mietendeckel und Mietpreisbremse ab. Die AfD ist als einzige Partei auch gegen sozialen Wohnungsbau.",
+    "sourceLinks": [
+      "https://www.tagesschau.de/inland/btw21/programmvergleich-wohnungsbau-101.html"
+    ]
+  },
+  {
+    "category": "Strafrecht",
+    "question": "Dein 12-jähriges Kind wurde beim Klauen erwischt. Was hat es im Knast zu erwarten?",
+    "answers": [
+      "Harte Drogen",
+      "Zwangsarbeit",
+      "Kontakt zu kriminellen Banden",
+      "Vereinsamung"
+    ],
+    "correctAnswer": "Keine",
+    "answerText": "Dein Kind erwartet nichts von alledem, denn 12-Jährige sind in Deutschland nicht strafmündig. Es sei denn, die AfD käme mit ihrer Forderung durch, das Strafmündigkeitsalter auf 12 Jahre herabzusenken. In diesem Fall wären alle vier Antworten möglich.",
+    "sourceLinks": [
+      "https://www.das-parlament.de/inland/recht/afd-will-strafmuendigkeit-ab-zwoelf-jahren"
+    ]
+  },
+  {
+    "category": "Familie & Beruf",
+    "question": "\"Vereinbarkeit von Familie und Beruf\" sowie \"gleicher Lohn für gleiche Arbeit\" sind…",
+    "answers": [
+      "Leitsätze aus DDR-Zeiten",
+      "Gleichstellungsprinzipien aus dem Grundgesetz",
+      "Bekenntnisse aus dem Buch von Annalena Baerbock"
+    ],
+    "correctAnswer": "B",
+    "answerText": "Die Förderung von berufstätigen Müttern und von Lohngleichheit ist Aufgabe von Gleichstellungs- bzw. Gender-Beauf&shy;tragten. Die AfD fordert als einzige Partei deren Ab&shy;schaffung und nimmt damit in Kauf, dass Frauen weniger verdienen und sich zwischen Kinder&shy;betreuung oder Lohnarbeit entscheiden müssen.",
+    "sourceLinks": [
+      "https://www.bundestag.de/dokumente/textarchiv/2022/kw17-kalenderblatt-gleichberechtigungsgesetz-504286"
+    ]
+  },
+  {
+    "category": "Regierungshandeln",
+    "question": "Der erste AfD-Bürgermeister wurde im August 2023 in Raguhn-Jeßnitz (Sachsen-Anhalt) gewählt. Was war seine erste Amtshandlung?",
+    "answers": [
+      "Erhöhung der Hundesteuer",
+      "Erhöhung der Grund- und Gewerbesteuer",
+      "Erhöhung der Kita-Gebühren"
+    ],
+    "correctAnswer": "A, B und C",
+    "answerText": "Noch im Wahlkampf hatte Hannes Loth, entgegen der AfD-Programmatik in verschiedenen Bundesländern versprochen, die Kita-Gebühren zu senken. Nach der Wahl tat er das Gegenteil. Nun zahlen Eltern mehr. Auch weitere Steuern und Gebühren wurden erhöht: Der Grund seien angeblich: \"die leeren Kassen\".",
+    "sourceLinks": [
+      "https://www.volksverpetzer.de/aktuelles/afd-versprach-gratis-kitas-teurer/"
+    ]
+  },
+  {
+    "category": "Mindestlohn",
+    "question": "Im November 2023 stellte die Partei Die Linke im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14 Euro. Welche Parteien stimmten dem Antrag zu?",
+    "answers": ["Keine", "AfD und SPD", "Nur die AfD", "Nur die Grünen"],
+    "correctAnswer": "A",
+    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14 Euro zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,82 Euro. Er gilt aber nicht für alle: Langzeitarbeitslose, Auszubildende und Selbstständige sind davon zum Beispiel ausgeschlossen.",
+    "sourceLinks": [
+      "https://www.ndr.de/nachrichten/niedersachsen/Wie-steht-die-AfD-zu-Buergergeld-Mindestlohn-und-Jobcenter,afd3144.html"
+    ]
+  },
+  {
+    "category": "Hartz IV",
+    "question": "Angenommen Du erhältst Arbeits&shy;losen&shy;geld 2 (\"Bürgergeld\"): Was erwartet Dich sowohl unter der Ampel- als auch unter einer CDU- oder AfD-Regierung?",
+    "answers": [
+      "Erhöhung des Bürgergelds um 15%",
+      "2 Monate lang kein Geld, wenn Du mal 'nen Job ablehnst",
+      "Eine Bezahlkarte"
+    ],
+    "correctAnswer": "B",
+    "answerText": "Wer einen Job nicht annimmt, dem wird das Arbeitslosengeld für bestimmte Zeit komplett gestrichen - so plant es die Ampel, so will es Jens Spahn (CDU) ins Grundgesetz schreiben und so fordert es auch die AfD.",
+    "sourceLinks": [
+      "https://www.derwesten.de/politik/buergergeld-jobcenter-angebote-jobs-sanktion-z-e-id300818124.html"
+    ]
+  }
+]

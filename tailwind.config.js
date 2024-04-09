@@ -5,14 +5,17 @@ module.exports = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#0e668f',
-          light: '#8cc9ef'
+          DEFAULT: "#0e668f",
+          light: "#8cc9ef",
         },
       },
+      fontSize: {
+        "2xs": "10px",
+      },
+      screens: {
+        xs: "480px",
+      },
     },
-    screens: {
-      'xs': '480px',
-    }
   },
   plugins: [],
 };

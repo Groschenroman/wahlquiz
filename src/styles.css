@@ -26,4 +26,8 @@
       background-image: url('/assets/bg-wood-floor-800.png');
     }
   }
+  p {
+    hyphens: auto;
+    @apply break-words;
+  }
 }

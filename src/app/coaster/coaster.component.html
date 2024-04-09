@@ -1,7 +1,14 @@
-<article class="scene flex flex-col items-center aspect-square">
+<article class="scene block max-w-full relative">
+  <button
+    (click)="showBackSide = !showBackSide"
+    class="absolute top-full left-1/2 -translate-x-1/2 min-h-8 rounded-b-md bg-primary text-white text-xs text-right py-1 px-2 hover:bg-primary-light hover:text-primary"
+  >
+    Umdrehen
+  </button>
+
   <div
     [class.is-flipped]="showBackSide === true"
-    class="coaster relative w-full h-full transition-transform duration-500 aspect-square"
+    class="coaster relative w-full h-full transition-transform duration-500 aspect-square mb-10"
   >
     <!-- Coaster front side -->
     <div
@@ -13,25 +20,26 @@
         >
           <header class="flex items-center justify-between">
             <h2 class="flex flex-col leading-none">
-              <span class="uppercase text-white text-5xl"
+              <span class="uppercase text-white text-4xl"
                 >Frage {{ questionNumber }}</span
               >
-              <span class="text-4xl text-primary-light -mt-5" aria-hidden="true"
+              <span class="text-3xl text-primary-light -mt-5" aria-hidden="true"
                 >...</span
               >
-              <span class="text-xl text-primary-light uppercase">{{
-                data.category
-              }}</span>
+              <span
+                class="text-base leading-none text-primary-light uppercase"
+                >{{ data.category }}</span
+              >
             </h2>
             <img
               src="/assets/wahlquiz-2024-logo-small.png"
               alt="Wahlquiz 2024 Logo"
-              class="max-h-20 row-span-3"
+              class="max-h-16 row-span-3"
             />
           </header>
-          <main class="py-4 text-sm text-white">
-            <p>{{ data.question }}</p>
-            <ol class="answers mt-2 ml-4">
+          <main class="py-2 text-xs text-white">
+            <p [innerHTML]="data.question"></p>
+            <ol class="answers mt-1 ml-4">
               <li
                 *ngFor="let answer of data.answers"
                 class="marker:font-extrabold"
@@ -43,39 +51,59 @@
         </div>
       </div>
     </div>
+    <button
+      (click)="copyUrl(questionNumber)"
+      class="absolute top-0 right-0 rounded-xl p-1 hover:px-2 leading-none bg-opacity-80 bg-white text-primary hover:bg-opacity-100 hover:bg-primary hover:text-white group"
+    >
+    <span class="absolute top-0 z-10 right-3 text-xs pt-1.5 pb-1 w-0 overflow-hidden text-transparent rounded-l-xl px-2 transition-all group-hover:text-white group-hover:w-[130%] group-hover:right-[70%] group-hover:bg-primary group-hover:fill-white">Bierdeckel teilen</span>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        data-name="300%"
+        viewBox="0 0 100 100"
+        class="fill-primary hover:fill-white peer-hover:fill-white group-hover:fill-white inline-block h-5"
+      >
+        <path
+          d="M73.9 28.1a.3.3 0 0 1-.1-.2c-.1-.2-.1-.3-.2-.4v-.2l-.8-.8h-.2l-.4-.2H52.3a3 3 0 0 0 0 6h11.5l-13.3 13a2.9 2.9 0 0 0 0 4.2 3 3 0 0 0 2.1.9 2.7 2.7 0 0 0 2.1-.9L68 36.2v11.5a3 3 0 0 0 6 0V29a1.3 1.3 0 0 0-.1-.6Z"
+        />
+        <path
+          d="M62.8 68H32V37.3h10.1v-6H29a2.9 2.9 0 0 0-3 3V71a2.9 2.9 0 0 0 3 3h36.8a3 3 0 0 0 3-3V57.9h-6Z"
+        />
+      </svg>
+    </button>
+
 
     <!-- Coaster back side -->
     <div
       class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 bg-primary shadow-md aspect-square"
     >
       <div class="bg-white rounded-lg h-full p-1">
-        <div class="rounded-lg h-full p-2">
+        <div class="rounded-lg h-full p-2 pt-0">
           <header class="flex items-center justify-between">
             <img
               src="/assets/wahlquiz-2024-logo-small.png"
               alt="Wahlquiz 2024 Logo"
-              class="max-h-20 row-span-3 mr-4"
+              class="max-h-16 row-span-3 mr-4"
             />
             <h2 class="flex flex-col leading-none w-full">
-              <span class="uppercase text-primary text-4xl font-sans"
+              <span class="uppercase text-primary text-2xl font-sans"
                 >Antwort {{ questionNumber }}</span
               >
-              <span class="text-4xl text-primary -mt-5" aria-hidden="true"
+              <span class="text-2xl text-primary -mt-4" aria-hidden="true"
                 >......</span
               >
-              <span class="text-xl text-primary uppercase"
+              <span class="text-base leading-none text-primary uppercase"
                 >Richtig:&nbsp;<span class="font-sans">{{
                   data.correctAnswer
                 }}</span></span
               >
             </h2>
           </header>
-          <main class="py-4 text-sm text-primary">
-            <p>{{ data.answerText }}</p>
+          <main class="py-2 text-xs text-primary">
+            <p [innerHTML]="data.answerText"></p>
           </main>
-          <footer>
-            <h3 class="text-xl text-primary">Glaubst Du nicht?</h3>
-            <ul class="flex justify-start">
+          <footer class="flex items-center">
+            <h3 class="text-sm text-primary">Glaubst Du nicht?</h3>
+            <ul class="flex flex-wrap items-center">
               <li
                 *ngFor="let srcLink of data.sourceLinks; let i = index"
                 class="mt-1 mr-2"
@@ -84,13 +112,13 @@
                   [href]="srcLink"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="block rounded-full bg-primary hover:bg-primary-light text-white text-sm py-1 pl-2 pr-3"
+                  class="block rounded-full bg-primary hover:bg-primary-light text-white text-2xs leading-none pl-1.5 pr-2 pt-1.5 pb-1 ml-1"
                   ><svg
                     xmlns="http://www.w3.org/2000/svg"
                     xml:space="preserve"
                     viewBox="-52.965 -55.577 1024 1280"
                     aria-hidden="true"
-                    class="fill-white inline-block mr-1 h-5 max-h-5"
+                    class="fill-white inline-block mr-1 h-4 max-h-4"
                   >
                     <path
                       d="M771.021 465.788 823.1 413.71l19.325-19.326c18.411-18.411 34.208-40.485 44.839-64.296 12.379-27.724 19.586-55.811 21.295-86.237 1.468-26.135-2.293-53.468-10.335-78.356-17.884-55.35-56.511-103.12-107.782-130.962C740.475 7.399 681.702.331 626.544 13.628c-41.43 9.988-78.529 32.84-108.469 62.779L403.648 190.834l-49.124 49.124c-28.146 28.146-49.242 60.945-61.237 99.061-14.162 45.001-13.143 96.721 3.066 141.025 4.728 12.922 10.266 25.726 17.029 37.73 6.829 12.121 15.354 23.115 24.065 33.927 17.569 21.804 40.766 40.08 65.371 53.275 21.601 11.585 48.925 5.261 61.471-16.471 11.972-20.735 5.146-49.878-16.471-61.471a191.86 191.86 0 0 1-24.772-15.841l9.154 6.976a189.823 189.823 0 0 1-34.135-33.854l7.164 9.209a186.157 186.157 0 0 1-24.052-41.444l4.649 11.139a186.906 186.906 0 0 1-12.379-46.56l1.543 11.971a188.226 188.226 0 0 1 .179-47.86l-1.6 11.558a187.078 187.078 0 0 1 12.2-45.198l-4.439 10.619a186.288 186.288 0 0 1 23.175-40.302l-6.976 9.154c11.498-14.983 25.603-27.953 38.931-41.281l63.632-63.632 62.222-62.222c12.986-12.986 25.634-26.739 40.14-38.054l-9.209 7.164a186.131 186.131 0 0 1 41.443-24.053l-11.139 4.649a186.943 186.943 0 0 1 46.559-12.38l-11.971 1.543a188.172 188.172 0 0 1 47.859.18l-11.557-1.6a187.078 187.078 0 0 1 45.198 12.2l-10.618-4.439a186.339 186.339 0 0 1 40.302 23.176l-9.154-6.976a189.307 189.307 0 0 1 34.066 33.801l-7.164-9.209a186.134 186.134 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.18 188.18 0 0 1-.179 47.86l1.6-11.558a187.068 187.068 0 0 1-12.201 45.198l4.439-10.618a186.246 186.246 0 0 1-23.175 40.302l6.976-9.154c-13.398 17.461-30.175 32.526-45.701 48.052l-42.036 42.035c-17.317 17.317-17.037 46.489.342 63.649 17.504 17.289 46.295 17.012 63.647-.339z"
@@ -107,32 +135,6 @@
           </footer>
         </div>
       </div>
-      <button
-        (click)="copyUrl(questionNumber)"
-        class="bg-primary text-white text-xs rounded-tl-xl rounded-br-xl absolute bottom-0 right-0 p-2 max-w-fit leading-none"
-      >
-        Teile diesen Bierdeckel mit anderen<svg
-          xmlns="http://www.w3.org/2000/svg"
-          data-name="300%"
-          viewBox="0 0 100 125"
-          x="0px"
-          y="0px"
-          class="fill-white inline-block mr-1 h-6 max-h-6"
-        >
-          <path
-            d="M73.9,28.1a.3.3,0,0,1-.1-.2c-.1-.2-.1-.3-.2-.4v-.2l-.8-.8h-.2l-.4-.2H52.3a3,3,0,0,0,0,6H63.8L50.5,45.3a2.9,2.9,0,0,0,0,4.2,3,3,0,0,0,2.1.9,2.7,2.7,0,0,0,2.1-.9L68,36.2V47.7a3,3,0,0,0,6,0V29a1.3,1.3,0,0,0-.1-.6Z"
-          />
-          <path
-            d="M62.8,68H32V37.3H42.1v-6H29a2.9,2.9,0,0,0-3,3V71a2.9,2.9,0,0,0,3,3H65.8a3,3,0,0,0,3-3V57.9h-6Z"
-          />
-        </svg>
-      </button>
     </div>
   </div>
-  <button
-    (click)="showBackSide = !showBackSide"
-    class="rounded-b-md bg-primary text-white text-xs py-1 px-2 hover:bg-primary-light hover:text-primary"
-  >
-    Umdrehen
-  </button>
 </article>
