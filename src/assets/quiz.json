@@ -97,10 +97,10 @@
   },
   {
     "category": "Mindestlohn",
-    "question": "Im November 2023 stellte die Partei Die Linke im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14 Euro. Welche Parteien stimmten dem Antrag zu?",
+    "question": "Im November 2023 stellte die Links&shy;partei im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14€. Welche Parteien stimmten dem Antrag zu?",
     "answers": ["Keine", "AfD und SPD", "Nur die AfD", "Nur die Grünen"],
     "correctAnswer": "A",
-    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14 Euro zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,82 Euro. Er gilt aber nicht für alle: Langzeitarbeitslose, Auszubildende und Selbstständige sind davon zum Beispiel ausgeschlossen.",
+    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,82€. Er gilt aber nicht für alle: Langzeitarbeitslose, Auszubildende und Selbstständige sind davon zum Beispiel ausgeschlossen.",
     "sourceLinks": [
       "https://www.ndr.de/nachrichten/niedersachsen/Wie-steht-die-AfD-zu-Buergergeld-Mindestlohn-und-Jobcenter,afd3144.html"
     ]
