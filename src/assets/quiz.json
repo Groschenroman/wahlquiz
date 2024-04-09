@@ -4,7 +4,7 @@
     "question": "Wenn man 45 Jahre lang arbeiten muss, um die volle Rente zu erhalten – wie alt ist man dann im Schnitt, wenn die Rente beginnt?",
     "answers": ["61", "67", "70", "79"],
     "correctAnswer": "C",
-    "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine Ausbildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.",
+    "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine Aus&shy;bildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.",
     "sourceLinks": ["dgb.de/themen/++co++f8cf4d0e-25d2-11e7-a32a-525400e5a74a"]
   },
   {
@@ -97,24 +97,24 @@
   },
   {
     "category": "Mindestlohn",
-    "question": "Im November 2023 stellte die Links&shy;partei im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14€. Welche Parteien stimmten dem Antrag zu?",
+    "question": "Im November 2023 stellte die Partei Die Linke im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14€. Welche Parteien stimmten dem Antrag zu?",
     "answers": ["Keine", "AfD und SPD", "Nur die AfD", "Nur die Grünen"],
     "correctAnswer": "A",
-    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,82€. Er gilt aber nicht für alle: Langzeitarbeitslose, Auszubildende und Selbstständige sind davon zum Beispiel ausgeschlossen.",
+    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,82€. Er gilt aber nicht für alle: Langzeit&shy;arbeitslose, Auszu&shy;bildende und Selbst&shy;ständige sind davon zum Beispiel ausgeschlossen.",
     "sourceLinks": [
       "https://www.ndr.de/nachrichten/niedersachsen/Wie-steht-die-AfD-zu-Buergergeld-Mindestlohn-und-Jobcenter,afd3144.html"
     ]
   },
   {
     "category": "Hartz IV",
-    "question": "Angenommen Du erhältst Arbeits&shy;losen&shy;geld 2 (\"Bürgergeld\"): Was erwartet Dich sowohl unter der Ampel- als auch unter einer CDU- oder AfD-Regierung?",
+    "question": "Angenommen Du erhältst Arbeits&shy;losen&shy;geld 2 (\"Bürgergeld\"): Was erwartet Dich sowohl unter der Ampel als auch unter einer CDU- oder AfD-Regierung?",
     "answers": [
       "Erhöhung des Bürgergelds um 15%",
-      "2 Monate lang kein Geld, wenn Du mal 'nen Job ablehnst",
-      "Eine Bezahlkarte"
+      "Du erhältst 2 Monate lang gar kein Geld, wenn Du mal einen Job ablehnst",
+      "Du kannst mit Deiner Bezahlkarte nur noch bestimmte Lebensmittel kaufen"
     ],
     "correctAnswer": "B",
-    "answerText": "Wer einen Job nicht annimmt, dem wird das Arbeitslosengeld für bestimmte Zeit komplett gestrichen - so plant es die Ampel, so will es Jens Spahn (CDU) ins Grundgesetz schreiben und so fordert es auch die AfD.",
+    "answerText": "Wer einen Job nicht annimmt, dem wird das Arbeits&shy;losen&shy;geld für bestimmte Zeit komplett gestrichen - so plant es die Ampel, so will es Jens Spahn (CDU) ins Grundgesetz schreiben und so fordert es auch die AfD.",
     "sourceLinks": [
       "https://www.derwesten.de/politik/buergergeld-jobcenter-angebote-jobs-sanktion-z-e-id300818124.html"
     ]
