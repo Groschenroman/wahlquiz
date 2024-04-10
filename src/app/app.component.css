@@ -1,5 +1,0 @@
-
-#main-content {
-  grid-template-columns: repeat(calc(1 / var(--division-factor)), minmax(0, 1fr));
-}
-

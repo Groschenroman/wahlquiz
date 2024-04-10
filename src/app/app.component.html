@@ -1,24 +1,24 @@
 <header class="max-h-fit px-5 py-3 flex items-center justify-center">
   <a href="/" target="_self" alt="Zur Wahlquiz 2024 Startseite">
     <h1
-      class="inline-flex justify-center text-center flex-col uppercase text-primary leading-none"
+      class="inline-flex justify-center text-center flex-col uppercase text-primary text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-black leading-none"
     >
-      <span class="inline-flex justify-center items-center text-2xl font-black">
+      <span class="inline-flex justify-center items-center">
         <span class="sr-only select-none">Wahlquiz 2024</span>
         <span aria-hidden="true">Wahl</span
         ><img
           src="/assets/wahlquiz-2024-logo-web.png"
           alt="Wahlquiz 2024 Logo"
           id="logo-header"
-          class="max-h-12 px-2"
+          class="max-h-16 xs:max-h-[72px] sm:max-h-20 lg:max-h-24 px-2"
         /><span aria-hidden="true">Quiz</span>
       </span>
-      <span class="mt-1 ml-3 font-black">2024</span>
+      <span class="mt-1 ml-3">2024</span>
     </h1>
   </a>
 </header>
 
-<main class="min-h-max grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 sm:grid-rows-5 xl:grid-rows-3 3xl:grid-rows-2 sm:gap-4 px-4 xs:px-5">
+<main class="min-h-max grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 sm:grid-rows-5 xl:grid-rows-3 3xl:grid-rows-2 sm:gap-4 px-4 xs:px-5 pt-5">
   <app-coaster
     *ngFor="let coaster of coasters; let i = index"
     [questionNumber]="i + 1"

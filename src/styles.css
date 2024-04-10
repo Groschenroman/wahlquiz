@@ -15,14 +15,9 @@
     font-family: Dangrek, system-ui, sans-serif;
   }
   body {
-    --division-factor: 1;
     @apply bg-[#e3b169];
+    background-image: url("/assets/bg-wood-floor-400.png");
     @apply bg-repeat;
-  }
-  @media screen and (max-width: 479px) {
-    body {
-      background-image: url("/assets/bg-wood-floor-400.png");
-    }
   }
   @screen xs {
     body {

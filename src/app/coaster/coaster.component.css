@@ -8,6 +8,18 @@
   @apply xl:h-[5vw] xl:max-h-[5vw] xl:w-[5vw] xl:max-w-[5vw];
 }
 
+button.group::before {
+  content: 'Bierdeckel teilen';
+  @apply absolute top-0 right-0;
+  @apply w-full h-full;
+  @apply pt-1.5;
+  @apply z-10;
+  @apply origin-right translate-x-full transition-all;
+}
+button.group:hover::before {
+  @apply -translate-x-[20%];
+}
+
 /**
  * 3D Flip Card animation
 */
