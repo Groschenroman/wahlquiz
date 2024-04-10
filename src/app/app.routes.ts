@@ -6,4 +6,6 @@ export const routes: Routes = [
   { path: 'bierdeckel', component: CoasterGridComponent },
   { path: '', redirectTo: 'bierdeckel', pathMatch: 'full' },
   { path: 'bierdeckel/:id', component: CoasterComponent },
+  // Not found always redirects to the main page
+  { path: '**', redirectTo: 'bierdeckel', pathMatch: 'full' },
 ];
