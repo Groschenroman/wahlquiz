@@ -10,7 +10,7 @@ import { DOCUMENT } from '@angular/common';
 export class QuizService {
   // Share data
   title = 'Wahl-Quiz 2024';
-  baseUrl = `https://www.wahlquiz.app/bierdeckel`;
+  baseUrl = `https://wahlquiz.app/bierdeckel`;
 
   private sharingResult = signal('');
 
