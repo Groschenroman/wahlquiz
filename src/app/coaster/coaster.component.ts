@@ -19,7 +19,7 @@ export class CoasterComponent {
 
   // Share data
   title = 'Wahl-Quiz 2024';
-  baseUrl = `https://wahlquiz.app/frage/`;
+  baseUrl = `https://wahlquiz.app/frage`;
 
   public sharingCoaster(): void {
     this.shareCoaster.emit({
