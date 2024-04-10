@@ -16,9 +16,25 @@
     </a>
     <span class="mt-1 ml-3">2024</span>
   </h1>
+  <div
+    [ngClass]="sharingResult() !== '' ? 'translate-x-0' : 'translate-x-[100vw]'"
+    class="fixed top-8 right-8 z-50 max-w-[80%] bg-white text-primary border-[3px] border-primary text-base px-4 py-3 shadow-2xl drop-shadow-2xl rounded-xl transition-transform cursor-default"
+    aria-live="polite"
+    role="alert"
+  >
+    <button
+      (click)="dismissNotification()"
+      class="fixed -top-2.5 -right-2.5 w-7 h-7 flex items-center justify-center bg-primary text-white border-2 border-white border-solid shadow-md rounded-full"
+    >
+      &times;
+    </button>
+    {{ sharingResult() }}
+  </div>
 </header>
 
-<router-outlet />
+<main class="min-h-max p-4 2xs:p-5">
+  <router-outlet />
+</main>
 
 <footer
   class="max-h-max p-5 flex flex-col justify-center items-center text-center text-sm text-primary"

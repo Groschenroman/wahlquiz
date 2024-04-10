@@ -1,7 +1,7 @@
-import { CommonModule, DOCUMENT } from '@angular/common';
-import { Component, Inject, OnInit, signal } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Component, Signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-
+import { QuizService } from './services/quiz.service';
 
 @Component({
   selector: 'app-root',
@@ -10,4 +10,14 @@ import { RouterOutlet } from '@angular/router';
   templateUrl: './app.component.html',
   styleUrl: './app.component.css',
 })
-export class AppComponent {}
+export class AppComponent {
+  public sharingResult: Signal<string>;
+
+  constructor(private readonly _quizService: QuizService) {
+    this.sharingResult = this._quizService.getSharingResult();
+  }
+
+  dismissNotification(): void {
+    this._quizService.dismissNotification();
+  }
+}
