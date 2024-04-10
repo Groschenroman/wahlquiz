@@ -1,11 +1,30 @@
-import { Routes } from '@angular/router';
+import { ActivatedRouteSnapshot, ResolveFn, Routes } from '@angular/router';
 import { CoasterComponent } from './coaster/coaster.component';
 import { CoasterGridComponent } from './coaster-grid/coaster-grid.component';
 
+const resolvedChildATitle: ResolveFn<string> = (
+  data: ActivatedRouteSnapshot
+) => {
+  if (data?.params?.['coasterId']) {
+    return Promise.resolve(
+      `Wahl-Quiz 2024 | Frage ${data.params['coasterId']}`
+    );
+  }
+  return Promise.resolve(`Wahl-Quiz 2024 | Bierdeckel`);
+};
+
 export const routes: Routes = [
-  { path: '', component: CoasterGridComponent },
-  { path: 'bierdeckel/:coasterId', component: CoasterComponent },
-  { path: '', redirectTo: '/', pathMatch: 'full' },
+  {
+    path: 'bierdeckel/:coasterId',
+    title: resolvedChildATitle,
+    component: CoasterComponent,
+  },
+  {
+    path: 'bierdeckel',
+    component: CoasterGridComponent,
+    title: 'Wahl-Quiz 2024',
+  },
+  { path: '', redirectTo: 'bierdeckel', pathMatch: 'full' },
   // Not found always redirects to the main page
-  { path: '**', redirectTo: '/', pathMatch: 'full' },
+  { path: '**', redirectTo: 'bierdeckel', pathMatch: 'full' },
 ];
