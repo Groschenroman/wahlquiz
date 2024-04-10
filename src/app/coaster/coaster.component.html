@@ -57,9 +57,8 @@
         </div>
       </div>
     </div>
-    <div *ngIf="result()" class="share-result absolute top-0 left-1/2 -translate-x-1/2 bg-primary text-white text-sm py-1 px-2 w-full">{{ result() }}</div>
     <button
-      (click)="shareCoaster()"
+      (click)="sharingCoaster()"
       class="absolute top-0 right-0 z-0 flex items-baseline justify-end rounded-xl text-sm text-right leading-none bg-white text-primary overflow-hidden w-7 shadow-md transition-all hover:w-40 group"
     >
       <svg

@@ -1,6 +1,7 @@
 import { CommonModule } from '@angular/common';
-import { Component, Input, signal } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { ICoaster } from '../coaster.interface';
+import { BehaviorSubject } from 'rxjs';
 
 @Component({
   selector: 'app-coaster',
@@ -12,33 +13,19 @@ import { ICoaster } from '../coaster.interface';
 export class CoasterComponent {
   @Input() questionNumber!: number;
   @Input() data!: ICoaster;
+  @Output() shareCoaster = new EventEmitter<ShareData>();
 
   public showBackSide = false;
 
   // Share data
   title = 'Wahl-Quiz 2024';
-  text = `Frage ${this.questionNumber}`;
   url = `https://wahlquiz.app/frage/${this.questionNumber}`;
-  result = signal('');
 
-  public async shareCoaster(): Promise<void> {
-    if (navigator && navigator.share) {
-      try {
-        await navigator.share({
-          title: this.title,
-          text: this.text,
-          url: this.url,
-        });
-        this.result.set('Bierdeckel erfolgreich geteilt! 🍻');
-      } catch (err) {
-        this.result.set(`Huch! Ein Fehler: ${err}`);
-      }
-    } else {
-      const url = window.location.href + `/frage/${this.questionNumber}`;
-      navigator.clipboard.writeText(url);
-      alert(
-        'Der Link zu diesem Bierdeckel wurde in die Zwischenablage kopiert!'
-      );
-    }
+  public sharingCoaster(): void {
+    this.shareCoaster.emit({
+      title: this.title,
+      text: this.questionNumber.toString(),
+      url: this.url,
+    });
   }
 }

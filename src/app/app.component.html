@@ -1,8 +1,14 @@
+<div
+  (click)="dismissNotification()"
+  [ngClass]="result() ? 'bg-opacity-60 z-40' : 'bg-opacity-0 -z-10'"
+  class="fixed inset-0 bg-black transition-all"
+></div>
+
 <header class="max-h-fit px-5 py-3 flex items-center justify-center">
-  <a href="/" target="_self" alt="Zur Wahlquiz 2024 Startseite">
-    <h1
-      class="inline-flex justify-center text-center flex-col uppercase text-primary text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-black leading-none"
-    >
+  <h1
+    class="inline-flex justify-center text-center flex-col uppercase text-primary text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-black leading-none"
+  >
+    <a href="/" target="_self" alt="Zur Wahlquiz 2024 Startseite">
       <span class="inline-flex justify-center items-center">
         <span class="sr-only select-none">Wahlquiz 2024</span>
         <span aria-hidden="true">Wahl</span
@@ -13,14 +19,30 @@
           class="max-h-16 xs:max-h-[72px] sm:max-h-20 lg:max-h-24 px-2"
         /><span aria-hidden="true">Quiz</span>
       </span>
-      <span class="mt-1 ml-3">2024</span>
-    </h1>
-  </a>
+    </a>
+    <span class="mt-1 ml-3">2024</span>
+  </h1>
+
+  <div
+    [class.translate-x-0]="result()"
+    class="fixed top-8 right-8 z-50 max-w-[80%] bg-white text-primary text-base px-4 py-3 shadow-xl drop-shadow-xl rounded-xl cursor-default transition-transform translate-x-[100vw]"
+  >
+    <button
+      (click)="dismissNotification()"
+      class="fixed -top-2.5 -right-2.5 w-7 h-7 flex items-center justify-center bg-primary text-white border-2 border-white border-solid shadow-md rounded-full"
+    >
+      &times;
+    </button>
+    {{ result() }}
+  </div>
 </header>
 
-<main class="min-h-max grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 sm:grid-rows-5 xl:grid-rows-3 3xl:grid-rows-2 sm:gap-4 px-4 xs:px-5 pt-5">
+<main
+  class="min-h-max grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 sm:grid-rows-5 xl:grid-rows-3 3xl:grid-rows-2 sm:gap-4 px-4 xs:px-5 pt-5"
+>
   <app-coaster
     *ngFor="let coaster of coasters; let i = index"
+    (shareCoaster)="onShareCoaster($event)"
     [questionNumber]="i + 1"
     [data]="coaster"
   ></app-coaster>
