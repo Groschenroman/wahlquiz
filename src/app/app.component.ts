@@ -47,7 +47,6 @@ export class AppComponent implements OnInit {
       }
     } else {
       await navigator.clipboard.writeText(data.url);
-      // console.log('Link copied to clipboard:', data.url);
       this.result.set(
         `Der Link zum Bierdeckel Nr. ${data.text} wurde in die Zwischenablage kopiert!`
       );

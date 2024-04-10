@@ -1,9 +1,3 @@
-<div
-  (click)="dismissNotification()"
-  [ngClass]="result() ? 'bg-opacity-60 z-40' : 'bg-opacity-0 -z-10'"
-  class="fixed inset-0 bg-black transition-all"
-></div>
-
 <header class="max-h-fit px-5 py-3 flex items-center justify-center">
   <h1
     class="inline-flex justify-center text-center flex-col uppercase text-primary text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-black leading-none"
@@ -24,8 +18,10 @@
   </h1>
 
   <div
-    [class.translate-x-0]="result()"
-    class="fixed top-8 right-8 z-50 max-w-[80%] bg-white text-primary text-base px-4 py-3 shadow-xl drop-shadow-xl rounded-xl cursor-default transition-transform translate-x-[100vw]"
+    [ngClass]="result() !== '' ? 'translate-x-0' : 'translate-x-[100vw]'"
+    class="fixed top-8 right-8 z-50 max-w-[80%] bg-white text-primary border-[3px] border-primary text-base px-4 py-3 shadow-2xl drop-shadow-2xl rounded-xl transition-transform cursor-default"
+    aria-live="polite"
+    role="alert"
   >
     <button
       (click)="dismissNotification()"

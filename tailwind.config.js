@@ -13,6 +13,7 @@ module.exports = {
         "2xs": "10px",
       },
       screens: {
+        "2xs": "340px",
         xs: "480px",
         "3xl": "1920px",
       },
