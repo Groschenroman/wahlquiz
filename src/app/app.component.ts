@@ -42,12 +42,11 @@ export class AppComponent implements OnInit {
           text: `Frage ${data.text}`,
           url: data.url,
         });
-        this.result.set('Bierdeckel erfolgreich geteilt! 🍻');
       } catch (err) {
-        this.result.set(`Huch! Ein Fehler: ${err}`);
+        console.error(`Huch! Ein Fehler: ${err}`);
       }
     } else {
-      navigator.clipboard.writeText(data.url);
+      await navigator.clipboard.writeText(data.url);
       // console.log('Link copied to clipboard:', data.url);
       this.result.set(
         `Der Link zum Bierdeckel Nr. ${data.text} wurde in die Zwischenablage kopiert!`
