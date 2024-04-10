@@ -1,7 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { ICoaster } from '../coaster.interface';
-import { BehaviorSubject } from 'rxjs';
 
 @Component({
   selector: 'app-coaster',
@@ -19,7 +18,7 @@ export class CoasterComponent {
 
   // Share data
   title = 'Wahl-Quiz 2024';
-  baseUrl = `https://www.wahlquiz.app/frage`;
+  baseUrl = `https://www.wahlquiz.app/bierdeckel`;
 
   public sharingCoaster(): void {
     this.shareCoaster.emit({
