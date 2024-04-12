@@ -12,7 +12,7 @@
     "question": "Mit welcher Partei an der Regierung hätten die Reichen noch mehr Netto vom Brutto?",
     "answers": ["CDU", "FDP", "AfD"],
     "correctAnswer": "A, B und C",
-    "answerText": "Tatsächlich würden die Reichen bei allen drei Parteien besonders profitieren – am meisten bei der AfD. Wer heute 300.000€ im Jahr verdient, erhält von der AfD oben&shy;drein ein Steuergeschenk in Höhe von 42.000€. Ein Ehepaar mit zwei Kindern und 40.000€ Jahreseinkommen hätte dagegen nur 20€ mehr.",
+    "answerText": "Tatsächlich würden die Reichen bei allen drei Par&shy;teien besonders profi&shy;tieren – am meisten bei der AfD. Ein Ehepaar mit 2 Kindern, das 300.000 € im Jahr verdient, würde von der AfD ein Steuer&shy;geschenk in Höhe von 42.000 € erhalten. Eine vergleich&shy;bare Familie mit nur 40.000 € Jahres&shy;einkommen hätte nur 20 € mehr.",
     "sourceLinks": [
       "https://www.zew.de/fileadmin/FTP/ZEWKurzexpertisen/ZEW_Kurzexpertise2105.pdf"
     ]
@@ -20,9 +20,9 @@
   {
     "category": "Landwirtschaft",
     "question": "Bei den Bauernprotesten fordern Landwirte mehr Unterstützung. Welche Partei will die Subventionen für Landwirtschaft stärken?",
-    "answers": ["Die Grünen", "Die AfD", "Die FDP", "Keine der Parteien"],
-    "correctAnswer": "D",
-    "answerText": "Zwar schreibt die AfD in ihrem \"Sofort&shy;pogramm für die Land&shy;wirt&shy;schaft\", dass sie mehr staat&shy;liche Hilfen für Land&shy;wirt&shy;schaft will, aber in ihrem Grund&shy;satz&shy;pro&shy;gramm steht das Gegen&shy;teil: \"Die AfD lehnt Sub&shy;ven&shy;tionen generell ab\". Das Kapitel für Land&shy;wirt&shy;schaft lautet: \"We&shy;ni&shy;ger Sub&shy;ven&shy;tionen, mehr Wett&shy;be&shy;werb\"",
+    "answers": ["Die Grünen", "Die AfD", "Die FDP"],
+    "correctAnswer": "Keine der Parteien",
+    "answerText": "Die AfD hat während der Bauern&shy;pro&shy;teste zwar mehr staat&shy;liche Hilfen für die Land&shy;wirt&shy;schaft gefordert, aber in ihrem Grund&shy;satz&shy;pro&shy;gramm steht das genaue Gegen&shy;teil: \"Die AfD lehnt Sub&shy;ven&shy;tionen generell ab\". Das Kapitel für Land&shy;wirt&shy;schaft lautet: \"We&shy;ni&shy;ger Sub&shy;ven&shy;tionen, mehr Wett&shy;be&shy;werb\".",
     "sourceLinks": [
       "https://www.ndr.de/nachrichten/niedersachsen/Agrarpolitik-Wie-widerspruechlich-agiert-die-AfD,afd3118.html"
     ]
@@ -76,7 +76,7 @@
       "Bekenntnisse aus dem Buch von Annalena Baerbock"
     ],
     "correctAnswer": "B",
-    "answerText": "Die Förderung von berufstätigen Müttern und von Lohngleichheit ist Aufgabe von Gleichstellungs- bzw. Gender-Beauf&shy;tragten. Die AfD fordert als einzige Partei deren Ab&shy;schaffung und nimmt damit in Kauf, dass Frauen weniger verdienen und sich zwischen Kinder&shy;betreuung oder Lohnarbeit entscheiden müssen.",
+    "answerText": "Die Förderung von berufstätigen Müttern und von Lohngleichheit ist Aufgabe von Gleich&shy;stel&shy;lungs&shy;beauf&shy;tragten. Die AfD fordert als einzige Partei deren Ab&shy;schaf&shy;fung und nimmt damit in Kauf, dass Frauen weniger verdienen und sich zwischen Kinder&shy;betreuung oder Lohnarbeit entscheiden müssen.",
     "sourceLinks": [
       "https://www.bundestag.de/dokumente/textarchiv/2022/kw17-kalenderblatt-gleichberechtigungsgesetz-504286"
     ]
@@ -90,7 +90,7 @@
       "Erhöhung der Kita-Gebühren"
     ],
     "correctAnswer": "A, B und C",
-    "answerText": "Noch im Wahlkampf hatte Hannes Loth, entgegen der AfD-Programmatik in verschiedenen Bundesländern versprochen, die Kita-Gebühren zu senken. Nach der Wahl tat er das Gegenteil. Nun zahlen Eltern mehr. Auch weitere Steuern und Gebühren wurden erhöht: Der Grund seien angeblich: \"die leeren Kassen\".",
+    "answerText": "Noch im Wahlkampf hatte Hannes Loth entgegen der AfD-Programmatik in verschiedenen Bundesländern versprochen, die Kita-Gebühren zu senken. Nach der Wahl tat er das Gegenteil. Nun zahlen Eltern mehr. Auch weitere Steuern und Gebühren wurden erhöht: Der Grund seien angeblich: \"die leeren Kassen\".",
     "sourceLinks": [
       "https://www.volksverpetzer.de/aktuelles/afd-versprach-gratis-kitas-teurer/"
     ]
@@ -107,16 +107,17 @@
   },
   {
     "category": "Hartz IV",
-    "question": "Angenommen Du erhältst Arbeits&shy;losen&shy;geld 2 (\"Bürgergeld\"): Was erwartet Dich sowohl unter der Ampel als auch unter einer CDU- oder AfD-Regierung?",
+    "question": "Du wirst morgen arbeits&shy;los und bist auf Bürger&shy;geld angewiesen. Was erwartet Dich, wenn CDU oder AfD regieren würden?",
     "answers": [
       "Erhöhung des Bürgergelds um 15%",
-      "Du erhältst 2 Monate lang gar kein Geld, wenn Du mal einen Job ablehnst",
-      "Du kannst mit Deiner Bezahlkarte nur noch bestimmte Lebensmittel kaufen"
+      "Kürzung um 100%, wenn Du einen Job nicht annimmst",
+      "Zwangsvorführung vor dem Amtsarzt"
     ],
-    "correctAnswer": "B",
-    "answerText": "Wer einen Job nicht annimmt, dem wird das Arbeits&shy;losen&shy;geld für bestimmte Zeit komplett gestrichen - so plant es die Ampel, so will es Jens Spahn (CDU) ins Grundgesetz schreiben und so fordert es auch die AfD.",
+    "correctAnswer": "B und C",
+    "answerText": "Beide Parteien wollen das Bürger&shy;geld bei Job-Ablehnung nicht bloß für zwei Monate streichen, wie es die Ampel be&shy;schlossen hat, sondern sogar auf unbe&shy;grenzte Zeit. Wenn Du krank bist, wird Dich die AfD nach 6 Monaten einem Amts&shy;arzt vorführen, der Dich ent&shy;weder zur Arbeit ver&shy;pflich&shy;tet oder direkt zwangs&shy;verentet.",
     "sourceLinks": [
-      "https://www.derwesten.de/politik/buergergeld-jobcenter-angebote-jobs-sanktion-z-e-id300818124.html"
+      "https://www.bundestag.de/presse/hib/kurzmeldungen-993622",
+      "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/24/1042/1042-pk.html?nn=4352766#top-5"
     ]
   }
 ]
