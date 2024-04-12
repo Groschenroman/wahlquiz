@@ -5,7 +5,9 @@
     "answers": ["61", "67", "70", "79"],
     "correctAnswer": "C",
     "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine Aus&shy;bildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.",
-    "sourceLinks": ["dgb.de/themen/++co++f8cf4d0e-25d2-11e7-a32a-525400e5a74a"]
+    "sourceLinks": [
+      "https://dgb.de/themen/++co++f8cf4d0e-25d2-11e7-a32a-525400e5a74a"
+    ]
   },
   {
     "category": "Steuern",
