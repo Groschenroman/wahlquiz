@@ -14,7 +14,7 @@
     "question": "Mit welcher Partei an der Regierung hätten die Reichen noch mehr Netto vom Brutto?",
     "answers": ["CDU", "FDP", "AfD"],
     "correctAnswer": "A, B und C",
-    "answerText": "Tatsächlich würden die Reichen bei allen drei Par&shy;teien besonders profi&shy;tieren – am meisten bei der AfD. Ein Ehepaar mit 2 Kindern, das 300.000 € im Jahr verdient, würde von der AfD ein Steuer&shy;geschenk in Höhe von 42.000 € erhalten. Eine vergleich&shy;bare Familie mit nur 40.000 € Jahres&shy;einkommen hätte nur 20 € mehr.",
+    "answerText": "Tatsächlich würden die Reichen bei allen drei Par&shy;teien besonders profi&shy;tieren – am meisten bei der AfD. Ein Ehepaar mit 2 Kindern, das 300.000€ im Jahr verdient, würde von der AfD ein Steuer&shy;geschenk in Höhe von 42.000€ erhalten. Eine vergleich&shy;bare Familie mit nur 40.000€ Jahres&shy;einkommen hätte nur 20€ mehr.",
     "sourceLinks": [
       "https://www.zew.de/fileadmin/FTP/ZEWKurzexpertisen/ZEW_Kurzexpertise2105.pdf"
     ]
@@ -34,7 +34,7 @@
     "question": "In Deutschland gibt es eine Steuer, die aber nicht erhoben wird. Welche?",
     "answers": ["Tabaksteuer", "Vermögenssteuer", "Glücksspielsteuer", "Maut"],
     "correctAnswer": "B",
-    "answerText": "Die Vermögenssteuer galt Jahrzehnte, wird aber seit 1997 nicht mehr erhoben - zur Freude der etwa 1 Mio. Millionäre, die bereits ein Drittel des deutschen Ge&shy;samt&shy;ver&shy;mögens bei sich horten. Der Staat verzichtet auf Einnahmen von 20 Milliarden Euro pro Jahr, nur weil die FDP das so will. Und die CDU. Und die AfD.",
+    "answerText": "Die Vermögenssteuer galt Jahrzehnte lang, wird aber seit 1997 nicht mehr erhoben - zur Freude der etwa 1 Mio. Millionäre, die bereits ein Drittel des deutschen Ge&shy;samt&shy;ver&shy;mögens bei sich horten. Der Staat verzichtet auf Einnahmen von 20 Milliarden Euro pro Jahr, nur weil die FDP das so will. Und die CDU. Und die AfD.",
     "sourceLinks": [
       "https://www.mdr.de/nachrichten/deutschland/politik/vermoegen-steuer-keine-mehrheit-100.html"
     ]
@@ -56,7 +56,7 @@
   },
   {
     "category": "Strafrecht",
-    "question": "Dein 12-jähriges Kind wurde beim Klauen erwischt. Was hat es im Knast zu erwarten?",
+    "question": "Dein 12-jähriges Kind wurde beim Klauen erwischt. Was hat es im Gefängnis zu erwarten?",
     "answers": [
       "Harte Drogen",
       "Zwangsarbeit",
@@ -64,7 +64,7 @@
       "Vereinsamung"
     ],
     "correctAnswer": "Keine",
-    "answerText": "Dein Kind erwartet nichts von alledem, denn 12-Jährige sind in Deutschland nicht strafmündig. Es sei denn, die AfD käme mit ihrer Forderung durch, das Strafmündigkeitsalter auf 12 Jahre herabzusenken. In diesem Fall wären alle vier Antworten möglich.",
+    "answerText": "Dein Kind erwartet nichts von alledem, denn 12-Jährige sind in Deutschland nicht strafmündig. Es sei denn, die AfD käme mit ihrer Forderung durch, das Strafmündigkeitsalter auf 12 Jahre herabzusenken.",
     "sourceLinks": [
       "https://www.das-parlament.de/inland/recht/afd-will-strafmuendigkeit-ab-zwoelf-jahren"
     ]
@@ -92,7 +92,7 @@
       "Erhöhung der Kita-Gebühren"
     ],
     "correctAnswer": "A, B und C",
-    "answerText": "Noch im Wahlkampf hatte Hannes Loth entgegen der AfD-Programmatik in verschiedenen Bundesländern versprochen, die Kita-Gebühren zu senken. Nach der Wahl tat er das Gegenteil. Nun zahlen Eltern mehr. Auch weitere Steuern und Gebühren wurden erhöht: Der Grund seien angeblich: \"die leeren Kassen\".",
+    "answerText": "Noch im Wahlkampf hatte Hannes Loth entgegen der AfD-Programme verschiedener Bundesländer versprochen, die Kita-Gebühren zu senken. Nach der Wahl tat er das Gegenteil. Nun zahlen Eltern mehr. Auch weitere Steuern und Gebühren wurden erhöht. Der Grund seien angeblich \"die leeren Kassen\".",
     "sourceLinks": [
       "https://www.volksverpetzer.de/aktuelles/afd-versprach-gratis-kitas-teurer/"
     ]

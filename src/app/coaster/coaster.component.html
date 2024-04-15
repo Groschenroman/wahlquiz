@@ -7,12 +7,14 @@
 
 <article
   *ngIf="data"
-  [ngClass]="singleCoaster === true ? 'block max-w-screen-2xs mx-auto mb-16' : 'mb-12'"
+  [ngClass]="
+    singleCoaster === true ? 'block max-w-screen-2xs mx-auto mb-16' : 'mb-12'
+  "
   class="scene block max-w-full relative"
 >
   <button
     (click)="showBackSide = !showBackSide"
-    class="absolute top-full left-1/2 -translate-x-1/2 min-h-8 rounded-b-md bg-primary text-white text-xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm xl:text-base text-right py-1 px-2 hover:bg-primary-light hover:text-primary"
+    class="absolute top-full left-1/2 -translate-x-1/2 min-h-8 rounded-b-md bg-primary text-white text-xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm xl:text-base text-right py-2 px-4 hover:bg-primary-light hover:text-primary"
   >
     Umdrehen
   </button>
@@ -24,7 +26,7 @@
     <!-- Coaster front side -->
     <div
       [class.lg:p-3]="singleCoaster === true"
-      class="coaster__face coaster__face--front absolute w-full h-full rounded-xl bg-white p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:p-3 shadow-md aspect-square"
+      class="coaster__face coaster__face--front absolute w-full h-full rounded-xl bg-white p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:p-3 2xl:p-3 shadow-md aspect-square"
     >
       <div class="rounded-lg h-full bg-primary p-2">
         <div
@@ -53,6 +55,11 @@
             />
           </header>
           <main
+            [ngClass]="
+              singleCoaster === true
+                ? '2xl:max-3xl:text-sm'
+                : '2xl:max-3xl:text-base'
+            "
             class="py-3 xs:max-sm:py-4 md:max-lg:py-2 lg:py-2 text-[3.75vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-xs 2xl:text-sm max-xs:leading-snug xs:max-sm:leading-snug md:max-lg:leading-snug lg:leading-normal text-white"
           >
             <p [innerHTML]="data.question"></p>
@@ -73,7 +80,7 @@
     <!-- Coaster back side -->
     <div
       [class.lg:p-3]="singleCoaster === true"
-      class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:max-sm:p-3 bg-primary shadow-md aspect-square"
+      class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:p-3 2xl:p-3 bg-primary shadow-md aspect-square"
     >
       <div class="bg-white rounded-lg h-full p-2">
         <div
@@ -87,7 +94,12 @@
             />
             <h2 class="flex flex-col leading-none w-full">
               <span
-                class="text-3xl xs:max-sm:text-5xl md:max-lg:text-4xl lg:text-3xl xl:max-2xl:text-2xl 2xl:max-3xl:text-4xl leading-none text-primary uppercase"
+                [ngClass]="
+                  singleCoaster === true
+                    ? '2xl:max-3xl:text-3xl'
+                    : '2xl:max-3xl:text-4xl'
+                "
+                class="text-3xl xs:max-sm:text-5xl md:max-lg:text-4xl lg:text-3xl xl:max-2xl:text-2xl leading-none text-primary uppercase"
                 >Antwort {{ coasterId }}</span
               >
               <span
@@ -97,14 +109,20 @@
               >
               <span
                 class="text-base xs:max-sm:text-xl md:max-lg:text-xl lg:text-base xl:max-2xl:text-base 2xl:max-3xl:text-lg leading-none text-primary uppercase"
-                >Richtig:&nbsp;<span class="font-sans xs:max-sm:text-lg md:max-lg:text-lg lg:text-sm xl:max-2xl:text-sm 2xl:max-3xl:text-base leading-none">{{
-                  data.correctAnswer
-                }}</span></span
+                >Richtig:&nbsp;<span
+                  class="font-sans xs:max-sm:text-lg md:max-lg:text-lg lg:text-sm xl:max-2xl:text-sm 2xl:max-3xl:text-base leading-none"
+                  >{{ data.correctAnswer }}</span
+                ></span
               >
             </h2>
           </header>
           <main
-            class="py-3 xs:max-sm:py-4 md:max-lg:py-3 lg:py-2 2xl:max-3xl:py-2 text-[3.75vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-sm max-xs:leading-snug xl:max-2xl:text-xs 2xl:max-3xl:text-base lg:leading-snug text-primary"
+            [ngClass]="
+              singleCoaster === true
+                ? '2xl:max-3xl:text-sm'
+                : '2xl:max-3xl:text-base'
+            "
+            class="py-3 xs:max-sm:py-4 md:max-lg:py-3 lg:py-2 2xl:max-3xl:py-2 text-[3.75vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-sm max-xs:leading-snug xl:max-2xl:text-xs lg:leading-snug text-primary"
           >
             <p [innerHTML]="data.answerText"></p>
           </main>
