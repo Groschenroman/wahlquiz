@@ -5,4 +5,5 @@ export interface ICoaster {
   correctAnswer: string;
   answerText: string;
   sourceLinks: string[];
+  sourceNames: string[];
 }

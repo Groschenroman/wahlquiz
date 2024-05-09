@@ -7,7 +7,8 @@
     "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine Aus&shy;bildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.",
     "sourceLinks": [
       "https://dgb.de/themen/++co++f8cf4d0e-25d2-11e7-a32a-525400e5a74a"
-    ]
+    ],
+    "sourceNames": ["DGB"]
   },
   {
     "category": "Steuern",
@@ -17,7 +18,8 @@
     "answerText": "Tatsächlich würden die Reichen bei allen drei Par&shy;teien besonders profi&shy;tieren – am meisten bei der AfD. Ein Ehepaar mit 2 Kindern, das 300.000€ im Jahr verdient, würde von der AfD ein Steuer&shy;geschenk in Höhe von 42.000€ erhalten. Eine vergleich&shy;bare Familie mit nur 40.000€ Jahres&shy;einkommen hätte nur 20€ mehr.",
     "sourceLinks": [
       "https://www.zew.de/fileadmin/FTP/ZEWKurzexpertisen/ZEW_Kurzexpertise2105.pdf"
-    ]
+    ],
+    "sourceNames": ["ZEW"]
   },
   {
     "category": "Landwirtschaft",
@@ -27,7 +29,8 @@
     "answerText": "Die AfD hat während der Bauern&shy;pro&shy;teste zwar mehr staat&shy;liche Hilfen für die Land&shy;wirt&shy;schaft gefordert, aber in ihrem Grund&shy;satz&shy;pro&shy;gramm steht das genaue Gegen&shy;teil: \"Die AfD lehnt Sub&shy;ven&shy;tionen generell ab\". Das Kapitel für Land&shy;wirt&shy;schaft lautet: \"We&shy;ni&shy;ger Sub&shy;ven&shy;tionen, mehr Wett&shy;be&shy;werb\".",
     "sourceLinks": [
       "https://www.ndr.de/nachrichten/niedersachsen/Agrarpolitik-Wie-widerspruechlich-agiert-die-AfD,afd3118.html"
-    ]
+    ],
+    "sourceNames": ["NDR"]
   },
   {
     "category": "Steuern",
@@ -37,7 +40,8 @@
     "answerText": "Die Vermögenssteuer galt Jahrzehnte lang, wird aber seit 1997 nicht mehr erhoben - zur Freude der etwa 1 Mio. Millionäre, die bereits ein Drittel des deutschen Ge&shy;samt&shy;ver&shy;mögens bei sich horten. Der Staat verzichtet auf Einnahmen von 20 Milliarden Euro pro Jahr, nur weil die FDP das so will. Und die CDU. Und die AfD.",
     "sourceLinks": [
       "https://www.mdr.de/nachrichten/deutschland/politik/vermoegen-steuer-keine-mehrheit-100.html"
-    ]
+    ],
+    "sourceNames": ["MDR"]
   },
   {
     "category": "Mieten",
@@ -52,7 +56,8 @@
     "answerText": "Union, FDP und AfD lehnen Mietendeckel und Mietpreisbremse ab. Die AfD ist als einzige Partei auch gegen sozialen Wohnungsbau.",
     "sourceLinks": [
       "https://www.tagesschau.de/inland/btw21/programmvergleich-wohnungsbau-101.html"
-    ]
+    ],
+    "sourceNames": ["Tagesschau"]
   },
   {
     "category": "Strafrecht",
@@ -67,7 +72,8 @@
     "answerText": "Dein Kind erwartet nichts von alledem, denn 12-Jährige sind in Deutschland nicht strafmündig. Es sei denn, die AfD käme mit ihrer Forderung durch, das Strafmündigkeitsalter auf 12 Jahre herabzusenken.",
     "sourceLinks": [
       "https://www.das-parlament.de/inland/recht/afd-will-strafmuendigkeit-ab-zwoelf-jahren"
-    ]
+    ],
+    "sourceNames": ["Das Parlament"]
   },
   {
     "category": "Familie & Beruf",
@@ -81,7 +87,8 @@
     "answerText": "Die Förderung von berufstätigen Müttern und von Lohngleichheit ist Aufgabe von Gleich&shy;stel&shy;lungs&shy;beauf&shy;tragten. Die AfD fordert als einzige Partei deren Ab&shy;schaf&shy;fung und nimmt damit in Kauf, dass Frauen weniger verdienen und sich zwischen Kinder&shy;betreuung oder Lohnarbeit entscheiden müssen.",
     "sourceLinks": [
       "https://www.aktion-mensch.de/inklusion/wahlen/bundestagswahl/analyse-der-wahlprogramme/afd-analyse"
-    ]
+    ],
+    "sourceNames": ["Aktion Mensch"]
   },
   {
     "category": "Regierungshandeln",
@@ -95,17 +102,19 @@
     "answerText": "Noch im Wahlkampf hatte Hannes Loth entgegen der AfD-Programme verschiedener Bundesländer versprochen, die Kita-Gebühren zu senken. Nach der Wahl tat er das Gegenteil. Nun zahlen Eltern mehr. Auch weitere Steuern und Gebühren wurden erhöht. Der Grund seien angeblich \"die leeren Kassen\".",
     "sourceLinks": [
       "https://www.volksverpetzer.de/aktuelles/afd-versprach-gratis-kitas-teurer/"
-    ]
+    ],
+    "sourceNames": ["Volksverpetzer"]
   },
   {
     "category": "Mindestlohn",
     "question": "Im November 2023 stellte die Partei Die Linke im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14€. Welche Parteien stimmten dem Antrag zu?",
     "answers": ["Keine", "AfD und SPD", "Nur die AfD", "Nur die Grünen"],
     "correctAnswer": "A",
-    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,41€. Er gilt aber nicht für alle: Langzeit&shy;arbeitslose, Auszu&shy;bildende und Selbst&shy;ständige sind davon zum Beispiel ausgeschlossen.",
+    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,41€. Er gilt aber nicht für alle: Langzeit&shy;arbeitslose und Selbst&shy;ständige sind davon zum Beispiel ausgeschlossen.* <button onclick='dispatchEvent(new CustomEvent(\"dialogOpener\", { bubbles: true }))' class='cursor-pointer'>ℹ️</button>",
     "sourceLinks": [
       "https://www.ndr.de/nachrichten/niedersachsen/Wie-steht-die-AfD-zu-Buergergeld-Mindestlohn-und-Jobcenter,afd3144.html"
-    ]
+    ],
+    "sourceNames": ["NDR"]
   },
   {
     "category": "Hartz IV",
@@ -120,6 +129,7 @@
     "sourceLinks": [
       "https://www.bundestag.de/presse/hib/kurzmeldungen-993622",
       "https://faz.net/aktuell/politik/inland/buergergeld-debatte-welche-plaene-die-cdu-verfolgt-19596856.html"
-    ]
+    ],
+    "sourceNames": ["Bundestag", "FAZ"]
   }
 ]

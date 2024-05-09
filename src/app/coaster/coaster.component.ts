@@ -1,33 +1,41 @@
 import { CommonModule } from '@angular/common';
 import {
   Component,
-  EventEmitter,
+  HostListener,
   Input,
   OnDestroy,
   OnInit,
-  Output,
 } from '@angular/core';
+import {
+  MatDialog,
+  MatDialogModule,
+  MatDialogRef,
+} from '@angular/material/dialog';
+import { ActivatedRoute, Params, Router, RouterLink } from '@angular/router';
+import { Subscription, filter, first, map } from 'rxjs';
+
 import { ICoaster } from '../interfaces/coaster.interface';
 import { QuizService } from '../services/quiz.service';
-import { ActivatedRoute, Params, Router, RouterLink } from '@angular/router';
-import { Subscription, catchError, filter, first, map, of } from 'rxjs';
+import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { InfoModalComponent } from '../info-modal/info-modal.component';
 
 @Component({
   selector: 'app-coaster',
-  standalone: true,
-  imports: [CommonModule, RouterLink],
   templateUrl: './coaster.component.html',
   styleUrl: './coaster.component.css',
+  imports: [CommonModule, MatDialogModule, RouterLink],
+  standalone: true,
 })
 export class CoasterComponent implements OnDestroy, OnInit {
   @Input()
   set questionNumber(coasterId: number) {
     this.coasterId = coasterId;
-    this.data = this._quizService.getCoaster(coasterId);
+    this.data = this.quizService.getCoaster(coasterId);
   }
 
   coasterId!: number;
   data!: ICoaster;
+  currentDialog: string | null = null;
 
   public showBackSide = false;
   public singleCoaster = false;
@@ -35,9 +43,11 @@ export class CoasterComponent implements OnDestroy, OnInit {
   private _subscription = new Subscription();
 
   constructor(
-    private route: ActivatedRoute,
-    private router: Router,
-    private readonly _quizService: QuizService
+    private readonly route: ActivatedRoute,
+    private readonly dialog: MatDialog,
+    private readonly domSanitizer: DomSanitizer,
+    private readonly router: Router,
+    private readonly quizService: QuizService
   ) {}
 
   ngOnInit(): void {
@@ -58,7 +68,7 @@ export class CoasterComponent implements OnDestroy, OnInit {
           return;
         }
         this.coasterId = coasterId;
-        this.data = this._quizService.getCoaster(this.coasterId);
+        this.data = this.quizService.getCoaster(this.coasterId);
         this.singleCoaster = true;
       });
     this._subscription.add(routeParamsSubscription);
@@ -69,6 +79,25 @@ export class CoasterComponent implements OnDestroy, OnInit {
   }
 
   public shareCoaster(): void {
-    this._quizService.shareCoaster(this.coasterId);
+    this.quizService.shareCoaster(this.coasterId);
+  }
+
+  sanitize(html: string): SafeHtml {
+    return this.domSanitizer.bypassSecurityTrustHtml(html);
+  }
+
+  @HostListener('window:dialogOpener', ['$event'])
+  private onDialogOpener(event: CustomEvent): void {
+    event.stopImmediatePropagation();
+    event.preventDefault();
+    if (this.currentDialog) {
+      return;
+    }
+    const openDialog = this.dialog.open(InfoModalComponent);
+    this.currentDialog = openDialog.id;
+
+    openDialog.afterClosed().subscribe(() => {
+      this.currentDialog = null;
+    });
   }
 }

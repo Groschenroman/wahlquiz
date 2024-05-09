@@ -29,3 +29,26 @@
     @apply break-words;
   }
 }
+
+html,
+body {
+  @apply h-full;
+}
+body {
+  @apply relative;
+}
+
+.cdk-overlay-backdrop.cdk-overlay-dark-backdrop.cdk-overlay-backdrop-showing,
+.cdk-overlay-container {
+  @apply fixed;
+  @apply top-1/2;
+  @apply left-1/2;
+  @apply -translate-x-1/2;
+  @apply -translate-y-1/2;
+}
+.cdk-overlay-backdrop.cdk-overlay-dark-backdrop.cdk-overlay-backdrop-showing {
+  @apply h-screen;
+  @apply w-screen;
+  @apply bg-black;
+  @apply bg-opacity-50;
+}

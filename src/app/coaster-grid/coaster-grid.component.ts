@@ -7,10 +7,10 @@ import { QuizService } from '../services/quiz.service';
 
 @Component({
   selector: 'app-coaster-grid',
-  standalone: true,
-  imports: [CoasterComponent, CommonModule],
   templateUrl: './coaster-grid.component.html',
   styleUrl: './coaster-grid.component.css',
+  imports: [CoasterComponent, CommonModule],
+  standalone: true,
 })
 export class CoasterGridComponent {
   coasters: ICoaster[];
