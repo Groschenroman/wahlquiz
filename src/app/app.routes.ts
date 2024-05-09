@@ -11,7 +11,7 @@ const resolvedChildATitle: ResolveFn<string> = (
       `Wahl-Quiz 2024 | Frage ${data.params['coasterId']}`
     );
   }
-  return Promise.resolve(`Wahl-Quiz 2024 | Bierdeckel`);
+  return Promise.resolve(`Wahl-Quiz 2024`);
 };
 
 export const routes: Routes = [
@@ -23,7 +23,7 @@ export const routes: Routes = [
   {
     path: 'bierdeckel',
     component: CoasterGridComponent,
-    title: 'Wahl-Quiz 2024',
+    title: resolvedChildATitle,
   },
   {
     path: 'impressum',
