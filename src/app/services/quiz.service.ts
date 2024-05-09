@@ -39,8 +39,8 @@ export class QuizService {
 
   public async shareCoaster(coasterId: number): Promise<void> {
     const shareData = {
-      title: this.title,
-      text: `Frage ${coasterId.toString()}`,
+      title: `${this.title} | Frage ${coasterId.toString()}`,
+      text: `Das Kneipenquiz zum Super-Wahljahr 2024. 10 Fragen rund um Wirtschaft und Soziales zu den Europa- und Kommunalwahlen sowie den Landtagswahlen in Brandenburg, Thüringen und Sachsen.`,
       url: `${this.baseUrl}/${coasterId}`,
     };
 
