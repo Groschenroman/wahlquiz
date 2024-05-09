@@ -4,6 +4,40 @@
 @use '@angular/material' as mat;
 // Plus imports for other components in your app.
 
+$quiz-turquoise: (
+  50: #eaf3e6,
+  100: #8cc9ef,
+  200: #a8cf97,
+  300: #85bb6d,
+  400: #6aad4e,
+  500: #0e668f,
+  600: #49962a,
+  700: #408c23,
+  800: #37821d,
+  900: #277012,
+  A100: #8cc9ef,
+  A200: #0e668f,
+  // This is the main accent color used, so that should be WW green (Initial value: #8eff73)
+  A400: #64ff40,
+  A700: #50ff26,
+  contrast: (
+    50: #000000,
+    100: #000000,
+    200: #000000,
+    300: #000000,
+    400: #000000,
+    500: #ffffff,
+    600: #ffffff,
+    700: #ffffff,
+    800: #ffffff,
+    900: #ffffff,
+    A100: #000000,
+    A200: #000000,
+    A400: #000000,
+    A700: #000000,
+  ),
+);
+
 // Include the common styles for Angular Material. We include this here so that you only
 // have to load a single css file for Angular Material in your app.
 // Be sure that you only ever include this mixin once!
@@ -12,8 +46,8 @@
 // Define the palettes for your theme using the Material Design palettes available in palette.scss
 // (imported above). For each palette, you can optionally specify a default, lighter, and darker
 // hue. Available color palettes: https://material.io/design/color/
-$wahlquiz-2024-primary: #0e668f; // mat.define-palette(mat.$indigo-palette);
-$wahlquiz-2024-accent: #8cc9ef; // mat.define-palette(mat.$pink-palette, A200, A100, A400);
+$wahlquiz-2024-primary:  mat.define-palette($quiz-turquoise, 500);
+$wahlquiz-2024-accent: mat.define-palette($quiz-turquoise, A200, A100);
 
 // The warn palette is optional (defaults to red).
 $wahlquiz-2024-warn: mat.define-palette(mat.$red-palette);
