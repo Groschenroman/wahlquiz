@@ -93,7 +93,9 @@ export class CoasterComponent implements OnDestroy, OnInit {
     if (this.currentDialog) {
       return;
     }
-    const openDialog = this.dialog.open(InfoModalComponent);
+    const openDialog = this.dialog.open(InfoModalComponent, {
+      data: event.detail.category,
+    });
     this.currentDialog = openDialog.id;
 
     openDialog.afterClosed().subscribe(() => {
