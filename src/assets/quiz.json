@@ -4,7 +4,7 @@
     "question": "Wenn man 45 Jahre lang arbeiten muss, um die volle Rente zu erhalten – wie alt ist man dann im Schnitt, wenn die Rente beginnt?",
     "answers": ["61", "67", "70", "79"],
     "correctAnswer": "C",
-    "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine Aus&shy;bildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.",
+    "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine schulische Aus&shy;bildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.* <button onclick='dispatchEvent(new CustomEvent(\"dialogOpener\", { bubbles: true, detail: { \"category\": \"Rente\" }}))' class='cursor-pointer' title='Für weitere Infos hier klicken'>ℹ️</button>",
     "sourceLinks": [
       "https://www.focus.de/politik/migration-rente-mieten-sollten-sie-die-afd-waehlen-die-partei-im-faktencheck_id_213103314.html"
     ],
@@ -110,7 +110,7 @@
     "question": "Im November 2023 stellte die Partei Die Linke im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14€. Welche Parteien stimmten dem Antrag zu?",
     "answers": ["Keine", "AfD und SPD", "Nur die AfD", "Nur die Grünen"],
     "correctAnswer": "A",
-    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,41€. Er gilt aber nicht für alle: Langzeit&shy;arbeitslose und Selbst&shy;ständige sind davon zum Beispiel ausgeschlossen.* <button onclick='dispatchEvent(new CustomEvent(\"dialogOpener\", { bubbles: true }))' class='cursor-pointer'>ℹ️</button>",
+    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,41€. Er gilt aber nicht für alle: Langzeit&shy;arbeitslose, Aus&shy;zu&shy;bil&shy;den&shy;de und Selbst&shy;ständige sind davon zum Beispiel ausgeschlossen.* <button onclick='dispatchEvent(new CustomEvent(\"dialogOpener\", { bubbles: true, detail: { \"category\": \"Mindestlohn\" }}))' class='cursor-pointer' title='Für weitere Infos hier klicken'>ℹ️</button>",
     "sourceLinks": [
       "https://www.ndr.de/nachrichten/niedersachsen/Wie-steht-die-AfD-zu-Buergergeld-Mindestlohn-und-Jobcenter,afd3144.html"
     ],
