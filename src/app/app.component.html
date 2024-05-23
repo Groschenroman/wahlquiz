@@ -40,5 +40,5 @@
   class="max-h-max p-5 pb-10 flex flex-col justify-center items-center text-center text-sm text-primary"
 >
   <p>Ein Kneipenquiz zum Wahljahr 2024</p>
-  <a routerLink="/impressum">Impressum</a>
+  <a *ngIf="showImprintLink()" routerLink="/impressum">Impressum</a>
 </footer>
