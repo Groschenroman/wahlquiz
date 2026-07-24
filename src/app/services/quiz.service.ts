@@ -3,7 +3,6 @@ import { Inject, Injectable, Signal, signal, DOCUMENT } from '@angular/core';
 import quiz from './../../assets/quiz.json';
 import { ICoaster } from '../interfaces/coaster.interface';
 
-
 @Injectable({
   providedIn: 'root',
 })
@@ -40,7 +39,7 @@ export class QuizService {
   public async shareCoaster(coasterId: number): Promise<void> {
     const shareData = {
       title: `${this.title} | Frage ${coasterId.toString()}`,
-      text: `Das Kneipenquiz zum Super-Wahljahr 2026. 10 Fragen rund um Wirtschaft und Soziales zu den Europa- und Kommunalwahlen sowie den Landtagswahlen in Brandenburg, Thüringen und Sachsen.`,
+      text: `Das Kneipenquiz zur Landtagswahl in Sachsen-Anhalt 2026. 10 Fragen rund um Wirtschaft, Soziales Bildung und Gesundheit.`,
       url: `${this.baseUrl}/${coasterId}`,
     };
 
