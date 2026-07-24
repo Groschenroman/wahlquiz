@@ -1,4 +1,4 @@
-import { CommonModule } from '@angular/common';
+
 import { Component } from '@angular/core';
 
 import { CoasterComponent } from './../coaster/coaster.component';
@@ -9,7 +9,7 @@ import { QuizService } from '../services/quiz.service';
     selector: 'app-coaster-grid',
     templateUrl: './coaster-grid.component.html',
     styleUrl: './coaster-grid.component.css',
-    imports: [CoasterComponent, CommonModule]
+    imports: [CoasterComponent]
 })
 export class CoasterGridComponent {
   coasters: ICoaster[];

@@ -1,218 +1,221 @@
-<a
-  *ngIf="singleCoaster === true"
-  [routerLink]="['/bierdeckel']"
-  class="block max-w-max mx-auto mb-5 bg-white text-primary py-2 px-3 rounded-xl shadow-md"
-  >&larr;&nbsp;Alle Bierdeckel anzeigen</a
->
+@if (singleCoaster === true) {
+  <a
+    [routerLink]="['/bierdeckel']"
+    class="block max-w-max mx-auto mb-5 bg-white text-primary py-2 px-3 rounded-xl shadow-md"
+    >&larr;&nbsp;Alle Bierdeckel anzeigen</a
+    >
+  }
 
-<article
-  *ngIf="data"
+  @if (data) {
+    <article
   [ngClass]="
     singleCoaster === true ? 'block max-w-screen-2xs mx-auto mb-16' : 'mb-12'
   "
-  class="scene block max-w-full relative"
->
-  <button
-    (click)="showBackSide = !showBackSide"
-    class="absolute top-full left-1/2 -translate-x-1/2 min-h-8 rounded-b-md bg-primary text-white text-xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm xl:text-base text-right py-2 px-4 hover:bg-primary-light hover:text-primary"
-  >
-    Umdrehen
-  </button>
-
-  <div
-    [class.is-flipped]="showBackSide === true"
-    class="coaster relative w-full h-full transition-transform duration-500 aspect-square"
-  >
-    <!-- Coaster front side -->
-    <div
-      [class.lg:p-3]="singleCoaster === true"
-      class="coaster__face coaster__face--front absolute w-full h-full rounded-xl bg-white p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:p-3 2xl:p-3 shadow-md aspect-square"
-    >
-      <div class="rounded-lg h-full bg-primary p-2">
-        <div
-          class="rounded-lg h-full border-4 border-dotted border-primary-light p-2 xs:max-sm:p-3 md:max-lg:p-3 md:max-lg:pt-2"
+      class="scene block max-w-full relative"
+      >
+      <button
+        (click)="showBackSide = !showBackSide"
+        class="absolute top-full left-1/2 -translate-x-1/2 min-h-8 rounded-b-md bg-primary text-white text-xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm xl:text-base text-right py-2 px-4 hover:bg-primary-light hover:text-primary"
         >
-          <header class="flex items-center justify-between">
-            <h2 class="flex flex-col leading-none">
-              <span
-                class="uppercase text-white text-4xl xs:max-sm:text-6xl md:max-lg:text-5xl xl:max-2xl:text-4xl lg:text-4xl"
-                >Frage {{ coasterId }}</span
+        Umdrehen
+      </button>
+      <div
+        [class.is-flipped]="showBackSide === true"
+        class="coaster relative w-full h-full transition-transform duration-500 aspect-square"
+        >
+        <!-- Coaster front side -->
+        <div
+          [class.lg:p-3]="singleCoaster === true"
+          class="coaster__face coaster__face--front absolute w-full h-full rounded-xl bg-white p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:p-3 2xl:p-3 shadow-md aspect-square"
+          >
+          <div class="rounded-lg h-full bg-primary p-2">
+            <div
+              class="rounded-lg h-full border-4 border-dotted border-primary-light p-2 xs:max-sm:p-3 md:max-lg:p-3 md:max-lg:pt-2"
               >
-              <span
-                class="text-3xl xs:max-sm:text-4xl md:max-lg:text-4xl leading-none text-primary-light -mt-5"
-                aria-hidden="true"
-                >...</span
-              >
-              <span
-                class="text-sm xs:max-sm:text-xl md:max-lg:text-base lg:text-xl xl:max-2xl:text-base leading-none text-primary-light uppercase"
-                >{{ data.category }}</span
-              >
-            </h2>
-            <img
-              src="/assets/wahlquiz-2026-logo-small.png"
-              alt="Wahlquiz 2026 Logo"
-              class="logo-badge row-span-3"
-            />
-          </header>
-          <main
+              <header class="flex items-center justify-between">
+                <h2 class="flex flex-col leading-none">
+                  <span
+                    class="uppercase text-white text-4xl xs:max-sm:text-6xl md:max-lg:text-5xl xl:max-2xl:text-4xl lg:text-4xl"
+                    >Frage {{ coasterId }}</span
+                    >
+                    <span
+                      class="text-3xl xs:max-sm:text-4xl md:max-lg:text-4xl leading-none text-primary-light -mt-5"
+                      aria-hidden="true"
+                      >...</span
+                      >
+                      <span
+                        class="text-sm xs:max-sm:text-xl md:max-lg:text-base lg:text-xl xl:max-2xl:text-base leading-none text-primary-light uppercase"
+                        >{{ data.category }}</span
+                        >
+                      </h2>
+                      <img
+                        src="/assets/wahlquiz-2026-logo-small.png"
+                        alt="Wahlquiz 2026 Logo"
+                        class="logo-badge row-span-3"
+                        />
+                    </header>
+                    <main
             [ngClass]="
               singleCoaster === true
                 ? '2xl:max-3xl:text-sm'
                 : '2xl:max-3xl:text-base'
             "
-            class="py-3 xs:max-sm:py-4 md:max-lg:py-2 lg:py-2 text-[3.75vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-xs 2xl:text-sm max-xs:leading-snug xs:max-sm:leading-snug md:max-lg:leading-snug lg:leading-normal text-white"
-          >
-            <p [innerHTML]="data.question"></p>
-            <ol
-              class="answers mt-0.5 xs:mt-1 xs:max-sm:mt-2 md:max-lg:mt-2 ml-5 xs:max-sm:leading-relaxed md:max-lg:leading-relaxed"
-            >
-              <li
-                *ngFor="let answer of data.answers"
-                [innerHTML]="answer"
-                class="marker:font-extrabold"
-              ></li>
-            </ol>
-          </main>
-        </div>
-      </div>
-    </div>
-
-    <!-- Coaster back side -->
-    <div
-      [class.lg:p-3]="singleCoaster === true"
-      class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:p-3 2xl:p-3 bg-primary shadow-md aspect-square"
-    >
-      <div class="bg-white rounded-lg h-full p-2">
-        <div
-          class="rounded-lg h-full p-2 pt-0 xs:max-sm:pt-2 md:max-lg:pt-2 2xl:max-3xl:pt-1"
-        >
-          <header class="flex items-center justify-between">
-            <img
-              src="/assets/wahlquiz-2026-logo-small.png"
-              alt="Wahlquiz 2026 Logo"
-              class="logo-badge row-span-3 mr-4"
-            />
-            <h2 class="flex flex-col leading-none w-full">
-              <span
+                      class="py-3 xs:max-sm:py-4 md:max-lg:py-2 lg:py-2 text-[3.75vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-xs 2xl:text-sm max-xs:leading-snug xs:max-sm:leading-snug md:max-lg:leading-snug lg:leading-normal text-white"
+                      >
+                      <p [innerHTML]="data.question"></p>
+                      <ol
+                        class="answers mt-0.5 xs:mt-1 xs:max-sm:mt-2 md:max-lg:mt-2 ml-5 xs:max-sm:leading-relaxed md:max-lg:leading-relaxed"
+                        >
+                        @for (answer of data.answers; track answer) {
+                          <li
+                            [innerHTML]="answer"
+                            class="marker:font-extrabold"
+                          ></li>
+                        }
+                      </ol>
+                    </main>
+                  </div>
+                </div>
+              </div>
+              <!-- Coaster back side -->
+              <div
+                [class.lg:p-3]="singleCoaster === true"
+                class="coaster__face coaster__face--back absolute w-full h-full rounded-xl p-2 2xs:max-xs:p-3 xs:max-sm:p-3 md:max-lg:p-3 2xl:p-3 bg-primary shadow-md aspect-square"
+                >
+                <div class="bg-white rounded-lg h-full p-2">
+                  <div
+                    class="rounded-lg h-full p-2 pt-0 xs:max-sm:pt-2 md:max-lg:pt-2 2xl:max-3xl:pt-1"
+                    >
+                    <header class="flex items-center justify-between">
+                      <img
+                        src="/assets/wahlquiz-2026-logo-small.png"
+                        alt="Wahlquiz 2026 Logo"
+                        class="logo-badge row-span-3 mr-4"
+                        />
+                      <h2 class="flex flex-col leading-none w-full">
+                        <span
                 [ngClass]="
                   singleCoaster === true
                     ? '2xl:max-3xl:text-3xl'
                     : '2xl:max-3xl:text-4xl'
                 "
-                class="text-3xl xs:max-sm:text-5xl md:max-lg:text-4xl lg:text-3xl xl:max-2xl:text-2xl leading-none text-primary uppercase"
-                >Antwort {{ coasterId }}</span
-              >
-              <span
-                class="text-2xl xs:max-sm:text-3xl md:max-lg:text-3xl 2xl:max-3xl:text-3xl text-primary -mt-4"
-                aria-hidden="true"
-                >......</span
-              >
-              <span
-                class="text-base xs:max-sm:text-xl md:max-lg:text-xl lg:text-base xl:max-2xl:text-base 2xl:max-3xl:text-lg leading-none text-primary uppercase"
-                >Richtig:&nbsp;<span
-                  class="font-sans xs:max-sm:text-lg md:max-lg:text-lg lg:text-sm xl:max-2xl:text-sm 2xl:max-3xl:text-base leading-none"
-                  >{{ data.correctAnswer }}</span
-                ></span
-              >
-            </h2>
-          </header>
-          <main
+                          class="text-3xl xs:max-sm:text-5xl md:max-lg:text-4xl lg:text-3xl xl:max-2xl:text-2xl leading-none text-primary uppercase"
+                          >Antwort {{ coasterId }}</span
+                          >
+                          <span
+                            class="text-2xl xs:max-sm:text-3xl md:max-lg:text-3xl 2xl:max-3xl:text-3xl text-primary -mt-4"
+                            aria-hidden="true"
+                            >......</span
+                            >
+                            <span
+                              class="text-base xs:max-sm:text-xl md:max-lg:text-xl lg:text-base xl:max-2xl:text-base 2xl:max-3xl:text-lg leading-none text-primary uppercase"
+                              >Richtig:&nbsp;<span
+                              class="font-sans xs:max-sm:text-lg md:max-lg:text-lg lg:text-sm xl:max-2xl:text-sm 2xl:max-3xl:text-base leading-none"
+                              >{{ data.correctAnswer }}</span
+                              ></span
+                              >
+                            </h2>
+                          </header>
+                          <main
             [ngClass]="
               singleCoaster === true
                 ? '2xl:max-3xl:text-sm'
                 : '2xl:max-3xl:text-base'
             "
-            class="py-3 xs:max-sm:py-4 md:max-lg:py-3 lg:py-2 2xl:max-3xl:py-2 text-[3.75vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-sm max-xs:leading-snug xl:max-2xl:text-xs lg:leading-snug text-primary"
-          >
-            <p [innerHTML]="sanitize(data.answerText)"></p>
-          </main>
-          <footer class="flex items-baseline">
-            <h3
-              class="text-sm xs:max-sm:text-xl md:max-lg:text-lg lg:text-base text-primary"
-            >
-              Glaubst Du nicht?
-            </h3>
-            <ul class="flex flex-wrap items-center">
-              <li
-                *ngFor="let srcLink of data.sourceLinks; let i = index"
-                class="mt-1 xs:max-sm:mt-2 md:max-lg:mt-1"
-              >
-                <a
-                  [href]="srcLink"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="block rounded-full bg-primary hover:bg-primary-light text-white text-2xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm leading-none pl-1.5 pt-1.5 xs:max-sm:pt-1 md:max-lg:pt-1 lg:pt-0.5 pb-1 pr-2 xs:max-sm:pr-3 md:max-lg:pr-3 ml-1 xs:max-sm:ml-2 md:max-lg:ml-2 whitespace-nowrap"
-                  ><svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    xml:space="preserve"
-                    viewBox="-52.965 -55.577 1024 1280"
-                    aria-hidden="true"
-                    class="fill-white inline-block mr-1 h-4 max-h-4"
-                  >
-                    <path
-                      d="M771.021 465.788 823.1 413.71l19.325-19.326c18.411-18.411 34.208-40.485 44.839-64.296 12.379-27.724 19.586-55.811 21.295-86.237 1.468-26.135-2.293-53.468-10.335-78.356-17.884-55.35-56.511-103.12-107.782-130.962C740.475 7.399 681.702.331 626.544 13.628c-41.43 9.988-78.529 32.84-108.469 62.779L403.648 190.834l-49.124 49.124c-28.146 28.146-49.242 60.945-61.237 99.061-14.162 45.001-13.143 96.721 3.066 141.025 4.728 12.922 10.266 25.726 17.029 37.73 6.829 12.121 15.354 23.115 24.065 33.927 17.569 21.804 40.766 40.08 65.371 53.275 21.601 11.585 48.925 5.261 61.471-16.471 11.972-20.735 5.146-49.878-16.471-61.471a191.86 191.86 0 0 1-24.772-15.841l9.154 6.976a189.823 189.823 0 0 1-34.135-33.854l7.164 9.209a186.157 186.157 0 0 1-24.052-41.444l4.649 11.139a186.906 186.906 0 0 1-12.379-46.56l1.543 11.971a188.226 188.226 0 0 1 .179-47.86l-1.6 11.558a187.078 187.078 0 0 1 12.2-45.198l-4.439 10.619a186.288 186.288 0 0 1 23.175-40.302l-6.976 9.154c11.498-14.983 25.603-27.953 38.931-41.281l63.632-63.632 62.222-62.222c12.986-12.986 25.634-26.739 40.14-38.054l-9.209 7.164a186.131 186.131 0 0 1 41.443-24.053l-11.139 4.649a186.943 186.943 0 0 1 46.559-12.38l-11.971 1.543a188.172 188.172 0 0 1 47.859.18l-11.557-1.6a187.078 187.078 0 0 1 45.198 12.2l-10.618-4.439a186.339 186.339 0 0 1 40.302 23.176l-9.154-6.976a189.307 189.307 0 0 1 34.066 33.801l-7.164-9.209a186.134 186.134 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.18 188.18 0 0 1-.179 47.86l1.6-11.558a187.068 187.068 0 0 1-12.201 45.198l4.439-10.618a186.246 186.246 0 0 1-23.175 40.302l6.976-9.154c-13.398 17.461-30.175 32.526-45.701 48.052l-42.036 42.035c-17.317 17.317-17.037 46.489.342 63.649 17.504 17.289 46.295 17.012 63.647-.339z"
-                    />
-                    <path
-                      d="m160.437 450.66-52.077 52.078a352106.45 352106.45 0 0 0-19.326 19.325c-18.411 18.411-34.208 40.484-44.839 64.296-12.378 27.725-19.585 55.811-21.294 86.237-1.468 26.135 2.293 53.469 10.335 78.357 17.884 55.35 56.511 103.118 107.783 130.96 49.967 27.134 108.74 34.202 163.897 20.904 41.429-9.987 78.531-32.839 108.469-62.778l114.427-114.427 49.124-49.124c28.146-28.146 49.241-60.944 61.236-99.06 14.162-45.002 13.143-96.722-3.065-141.026-4.728-12.922-10.266-25.725-17.028-37.73-6.829-12.121-15.354-23.116-24.065-33.927-17.568-21.804-40.767-40.08-65.372-53.274-21.601-11.583-48.924-5.261-61.471 16.471-11.972 20.735-5.146 49.879 16.471 61.471a191.932 191.932 0 0 1 24.773 15.84c-3.051-2.325-6.103-4.65-9.153-6.976a189.823 189.823 0 0 1 34.136 33.853c-2.388-3.07-4.775-6.14-7.164-9.209a186.157 186.157 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.126 188.126 0 0 1-.18 47.859l1.6-11.558a187.053 187.053 0 0 1-12.2 45.198l4.439-10.618a186.288 186.288 0 0 1-23.175 40.302l6.976-9.154c-11.497 14.983-25.603 27.953-38.931 41.281l-63.632 63.633-62.222 62.222c-12.987 12.986-25.633 26.739-40.14 38.054l9.209-7.164a186.157 186.157 0 0 1-41.444 24.052l11.139-4.648a186.955 186.955 0 0 1-46.559 12.38l11.971-1.544a188.172 188.172 0 0 1-47.859-.179l11.557 1.6a187.08 187.08 0 0 1-45.198-12.201l10.618 4.439a186.246 186.246 0 0 1-40.302-23.175l9.154 6.976a189.302 189.302 0 0 1-34.066-33.8l7.164 9.209a186.134 186.134 0 0 1-24.052-41.443l4.649 11.139a186.908 186.908 0 0 1-12.38-46.56l1.544 11.972a188.18 188.18 0 0 1 .179-47.86l-1.6 11.558a187.066 187.066 0 0 1 12.2-45.198l-4.439 10.618a186.28 186.28 0 0 1 23.176-40.303l-6.976 9.154c13.398-17.461 30.175-32.525 45.701-48.052l42.035-42.034c17.317-17.317 17.037-46.489-.341-63.649-17.51-17.289-46.301-17.012-63.652.34z"
-                    /></svg
-                  >Quelle:&nbsp;{{ data.sourceNames[i] }}
-                  <!-- <span *ngIf="data.sourceLinks.length > 1">&nbsp;{{ i + 1 }}</span> -->
-                </a>
-              </li>
-            </ul>
-          </footer>
-        </div>
-      </div>
-    </div>
-  </div>
+                            class="py-3 xs:max-sm:py-4 md:max-lg:py-3 lg:py-2 2xl:max-3xl:py-2 text-[3.75vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-sm max-xs:leading-snug xl:max-2xl:text-xs lg:leading-snug text-primary"
+                            >
+                            <p [innerHTML]="sanitize(data.answerText)"></p>
+                          </main>
+                          <footer class="flex items-baseline">
+                            <h3
+                              class="text-sm xs:max-sm:text-xl md:max-lg:text-lg lg:text-base text-primary"
+                              >
+                              Glaubst Du nicht?
+                            </h3>
+                            <ul class="flex flex-wrap items-center">
+                              @for (srcLink of data.sourceLinks; track srcLink; let i = $index) {
+                                <li
+                                  class="mt-1 xs:max-sm:mt-2 md:max-lg:mt-1"
+                                  >
+                                  <a
+                                    [href]="srcLink"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="block rounded-full bg-primary hover:bg-primary-light text-white text-2xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm leading-none pl-1.5 pt-1.5 xs:max-sm:pt-1 md:max-lg:pt-1 lg:pt-0.5 pb-1 pr-2 xs:max-sm:pr-3 md:max-lg:pr-3 ml-1 xs:max-sm:ml-2 md:max-lg:ml-2 whitespace-nowrap"
+                                    ><svg
+                                    xmlns="http://www.w3.org/2000/svg"
+                                    xml:space="preserve"
+                                    viewBox="-52.965 -55.577 1024 1280"
+                                    aria-hidden="true"
+                                    class="fill-white inline-block mr-1 h-4 max-h-4"
+                                    >
+                                    <path
+                                      d="M771.021 465.788 823.1 413.71l19.325-19.326c18.411-18.411 34.208-40.485 44.839-64.296 12.379-27.724 19.586-55.811 21.295-86.237 1.468-26.135-2.293-53.468-10.335-78.356-17.884-55.35-56.511-103.12-107.782-130.962C740.475 7.399 681.702.331 626.544 13.628c-41.43 9.988-78.529 32.84-108.469 62.779L403.648 190.834l-49.124 49.124c-28.146 28.146-49.242 60.945-61.237 99.061-14.162 45.001-13.143 96.721 3.066 141.025 4.728 12.922 10.266 25.726 17.029 37.73 6.829 12.121 15.354 23.115 24.065 33.927 17.569 21.804 40.766 40.08 65.371 53.275 21.601 11.585 48.925 5.261 61.471-16.471 11.972-20.735 5.146-49.878-16.471-61.471a191.86 191.86 0 0 1-24.772-15.841l9.154 6.976a189.823 189.823 0 0 1-34.135-33.854l7.164 9.209a186.157 186.157 0 0 1-24.052-41.444l4.649 11.139a186.906 186.906 0 0 1-12.379-46.56l1.543 11.971a188.226 188.226 0 0 1 .179-47.86l-1.6 11.558a187.078 187.078 0 0 1 12.2-45.198l-4.439 10.619a186.288 186.288 0 0 1 23.175-40.302l-6.976 9.154c11.498-14.983 25.603-27.953 38.931-41.281l63.632-63.632 62.222-62.222c12.986-12.986 25.634-26.739 40.14-38.054l-9.209 7.164a186.131 186.131 0 0 1 41.443-24.053l-11.139 4.649a186.943 186.943 0 0 1 46.559-12.38l-11.971 1.543a188.172 188.172 0 0 1 47.859.18l-11.557-1.6a187.078 187.078 0 0 1 45.198 12.2l-10.618-4.439a186.339 186.339 0 0 1 40.302 23.176l-9.154-6.976a189.307 189.307 0 0 1 34.066 33.801l-7.164-9.209a186.134 186.134 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.18 188.18 0 0 1-.179 47.86l1.6-11.558a187.068 187.068 0 0 1-12.201 45.198l4.439-10.618a186.246 186.246 0 0 1-23.175 40.302l6.976-9.154c-13.398 17.461-30.175 32.526-45.701 48.052l-42.036 42.035c-17.317 17.317-17.037 46.489.342 63.649 17.504 17.289 46.295 17.012 63.647-.339z"
+                                      />
+                                    <path
+                                      d="m160.437 450.66-52.077 52.078a352106.45 352106.45 0 0 0-19.326 19.325c-18.411 18.411-34.208 40.484-44.839 64.296-12.378 27.725-19.585 55.811-21.294 86.237-1.468 26.135 2.293 53.469 10.335 78.357 17.884 55.35 56.511 103.118 107.783 130.96 49.967 27.134 108.74 34.202 163.897 20.904 41.429-9.987 78.531-32.839 108.469-62.778l114.427-114.427 49.124-49.124c28.146-28.146 49.241-60.944 61.236-99.06 14.162-45.002 13.143-96.722-3.065-141.026-4.728-12.922-10.266-25.725-17.028-37.73-6.829-12.121-15.354-23.116-24.065-33.927-17.568-21.804-40.767-40.08-65.372-53.274-21.601-11.583-48.924-5.261-61.471 16.471-11.972 20.735-5.146 49.879 16.471 61.471a191.932 191.932 0 0 1 24.773 15.84c-3.051-2.325-6.103-4.65-9.153-6.976a189.823 189.823 0 0 1 34.136 33.853c-2.388-3.07-4.775-6.14-7.164-9.209a186.157 186.157 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.126 188.126 0 0 1-.18 47.859l1.6-11.558a187.053 187.053 0 0 1-12.2 45.198l4.439-10.618a186.288 186.288 0 0 1-23.175 40.302l6.976-9.154c-11.497 14.983-25.603 27.953-38.931 41.281l-63.632 63.633-62.222 62.222c-12.987 12.986-25.633 26.739-40.14 38.054l9.209-7.164a186.157 186.157 0 0 1-41.444 24.052l11.139-4.648a186.955 186.955 0 0 1-46.559 12.38l11.971-1.544a188.172 188.172 0 0 1-47.859-.179l11.557 1.6a187.08 187.08 0 0 1-45.198-12.201l10.618 4.439a186.246 186.246 0 0 1-40.302-23.175l9.154 6.976a189.302 189.302 0 0 1-34.066-33.8l7.164 9.209a186.134 186.134 0 0 1-24.052-41.443l4.649 11.139a186.908 186.908 0 0 1-12.38-46.56l1.544 11.972a188.18 188.18 0 0 1 .179-47.86l-1.6 11.558a187.066 187.066 0 0 1 12.2-45.198l-4.439 10.618a186.28 186.28 0 0 1 23.176-40.303l-6.976 9.154c13.398-17.461 30.175-32.525 45.701-48.052l42.035-42.034c17.317-17.317 17.037-46.489-.341-63.649-17.51-17.289-46.301-17.012-63.652.34z"
+                                      /></svg
+                                      >Quelle:&nbsp;{{ data.sourceNames[i] }}
+                                      <!-- <span *ngIf="data.sourceLinks.length > 1">&nbsp;{{ i + 1 }}</span> -->
+                                    </a>
+                                  </li>
+                                }
+                              </ul>
+                            </footer>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <button
+                      (click)="shareCoaster()"
+                      class="absolute -top-1 -right-1 z-0 flex items-baseline justify-end rounded-xl text-sm text-right leading-none bg-white text-primary overflow-hidden w-7 shadow-md transition-all hover:w-40 group"
+                      >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 100 100"
+                        class="fill-primary bg-white inline-block relative z-10 w-7 h-7 p-1"
+                        >
+                        <path
+                          d="M73.9 28.1a.3.3 0 0 1-.1-.2c-.1-.2-.1-.3-.2-.4v-.2l-.8-.8h-.2l-.4-.2H52.3a3 3 0 0 0 0 6h11.5l-13.3 13a2.9 2.9 0 0 0 0 4.2 3 3 0 0 0 2.1.9 2.7 2.7 0 0 0 2.1-.9L68 36.2v11.5a3 3 0 0 0 6 0V29a1.3 1.3 0 0 0-.1-.6Z"
+                          />
+                        <path
+                          d="M62.8 68H32V37.3h10.1v-6H29a2.9 2.9 0 0 0-3 3V71a2.9 2.9 0 0 0 3 3h36.8a3 3 0 0 0 3-3V57.9h-6Z"
+                          />
+                      </svg>
+                    </button>
+                  </article>
+                }
 
-  <button
-    (click)="shareCoaster()"
-    class="absolute -top-1 -right-1 z-0 flex items-baseline justify-end rounded-xl text-sm text-right leading-none bg-white text-primary overflow-hidden w-7 shadow-md transition-all hover:w-40 group"
-  >
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 100 100"
-      class="fill-primary bg-white inline-block relative z-10 w-7 h-7 p-1"
-    >
-      <path
-        d="M73.9 28.1a.3.3 0 0 1-.1-.2c-.1-.2-.1-.3-.2-.4v-.2l-.8-.8h-.2l-.4-.2H52.3a3 3 0 0 0 0 6h11.5l-13.3 13a2.9 2.9 0 0 0 0 4.2 3 3 0 0 0 2.1.9 2.7 2.7 0 0 0 2.1-.9L68 36.2v11.5a3 3 0 0 0 6 0V29a1.3 1.3 0 0 0-.1-.6Z"
-      />
-      <path
-        d="M62.8 68H32V37.3h10.1v-6H29a2.9 2.9 0 0 0-3 3V71a2.9 2.9 0 0 0 3 3h36.8a3 3 0 0 0 3-3V57.9h-6Z"
-      />
-    </svg>
-  </button>
-</article>
-
-<ul
-  *ngIf="singleCoaster === true"
-  class="flex flex-wrap items-center justify-center"
->
-  <li
-    *ngFor="let srcLink of data.sourceLinks; let i = index"
-    class="mt-1 xs:max-sm:mt-2 md:max-lg:mt-1 mr-2"
-  >
-    <a
-      [href]="srcLink"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="block rounded-full bg-primary hover:bg-primary-light text-white text-2xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm leading-none pl-1.5 pr-2 xs:max-sm:pr-3 md:max-lg:pr-3 pt-1.5 xs:max-sm:pt-1 md:max-lg:pt-1 lg:pt-0.5 pb-1 ml-1 xs:max-sm:ml-2 md:max-lg:ml-2"
-      ><svg
-        xmlns="http://www.w3.org/2000/svg"
-        xml:space="preserve"
-        viewBox="-52.965 -55.577 1024 1280"
-        aria-hidden="true"
-        class="fill-white inline-block mr-1 h-4 max-h-4"
-      >
-        <path
-          d="M771.021 465.788 823.1 413.71l19.325-19.326c18.411-18.411 34.208-40.485 44.839-64.296 12.379-27.724 19.586-55.811 21.295-86.237 1.468-26.135-2.293-53.468-10.335-78.356-17.884-55.35-56.511-103.12-107.782-130.962C740.475 7.399 681.702.331 626.544 13.628c-41.43 9.988-78.529 32.84-108.469 62.779L403.648 190.834l-49.124 49.124c-28.146 28.146-49.242 60.945-61.237 99.061-14.162 45.001-13.143 96.721 3.066 141.025 4.728 12.922 10.266 25.726 17.029 37.73 6.829 12.121 15.354 23.115 24.065 33.927 17.569 21.804 40.766 40.08 65.371 53.275 21.601 11.585 48.925 5.261 61.471-16.471 11.972-20.735 5.146-49.878-16.471-61.471a191.86 191.86 0 0 1-24.772-15.841l9.154 6.976a189.823 189.823 0 0 1-34.135-33.854l7.164 9.209a186.157 186.157 0 0 1-24.052-41.444l4.649 11.139a186.906 186.906 0 0 1-12.379-46.56l1.543 11.971a188.226 188.226 0 0 1 .179-47.86l-1.6 11.558a187.078 187.078 0 0 1 12.2-45.198l-4.439 10.619a186.288 186.288 0 0 1 23.175-40.302l-6.976 9.154c11.498-14.983 25.603-27.953 38.931-41.281l63.632-63.632 62.222-62.222c12.986-12.986 25.634-26.739 40.14-38.054l-9.209 7.164a186.131 186.131 0 0 1 41.443-24.053l-11.139 4.649a186.943 186.943 0 0 1 46.559-12.38l-11.971 1.543a188.172 188.172 0 0 1 47.859.18l-11.557-1.6a187.078 187.078 0 0 1 45.198 12.2l-10.618-4.439a186.339 186.339 0 0 1 40.302 23.176l-9.154-6.976a189.307 189.307 0 0 1 34.066 33.801l-7.164-9.209a186.134 186.134 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.18 188.18 0 0 1-.179 47.86l1.6-11.558a187.068 187.068 0 0 1-12.201 45.198l4.439-10.618a186.246 186.246 0 0 1-23.175 40.302l6.976-9.154c-13.398 17.461-30.175 32.526-45.701 48.052l-42.036 42.035c-17.317 17.317-17.037 46.489.342 63.649 17.504 17.289 46.295 17.012 63.647-.339z"
-        />
-        <path
-          d="m160.437 450.66-52.077 52.078a352106.45 352106.45 0 0 0-19.326 19.325c-18.411 18.411-34.208 40.484-44.839 64.296-12.378 27.725-19.585 55.811-21.294 86.237-1.468 26.135 2.293 53.469 10.335 78.357 17.884 55.35 56.511 103.118 107.783 130.96 49.967 27.134 108.74 34.202 163.897 20.904 41.429-9.987 78.531-32.839 108.469-62.778l114.427-114.427 49.124-49.124c28.146-28.146 49.241-60.944 61.236-99.06 14.162-45.002 13.143-96.722-3.065-141.026-4.728-12.922-10.266-25.725-17.028-37.73-6.829-12.121-15.354-23.116-24.065-33.927-17.568-21.804-40.767-40.08-65.372-53.274-21.601-11.583-48.924-5.261-61.471 16.471-11.972 20.735-5.146 49.879 16.471 61.471a191.932 191.932 0 0 1 24.773 15.84c-3.051-2.325-6.103-4.65-9.153-6.976a189.823 189.823 0 0 1 34.136 33.853c-2.388-3.07-4.775-6.14-7.164-9.209a186.157 186.157 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.126 188.126 0 0 1-.18 47.859l1.6-11.558a187.053 187.053 0 0 1-12.2 45.198l4.439-10.618a186.288 186.288 0 0 1-23.175 40.302l6.976-9.154c-11.497 14.983-25.603 27.953-38.931 41.281l-63.632 63.633-62.222 62.222c-12.987 12.986-25.633 26.739-40.14 38.054l9.209-7.164a186.157 186.157 0 0 1-41.444 24.052l11.139-4.648a186.955 186.955 0 0 1-46.559 12.38l11.971-1.544a188.172 188.172 0 0 1-47.859-.179l11.557 1.6a187.08 187.08 0 0 1-45.198-12.201l10.618 4.439a186.246 186.246 0 0 1-40.302-23.175l9.154 6.976a189.302 189.302 0 0 1-34.066-33.8l7.164 9.209a186.134 186.134 0 0 1-24.052-41.443l4.649 11.139a186.908 186.908 0 0 1-12.38-46.56l1.544 11.972a188.18 188.18 0 0 1 .179-47.86l-1.6 11.558a187.066 187.066 0 0 1 12.2-45.198l-4.439 10.618a186.28 186.28 0 0 1 23.176-40.303l-6.976 9.154c13.398-17.461 30.175-32.525 45.701-48.052l42.035-42.034c17.317-17.317 17.037-46.489-.341-63.649-17.51-17.289-46.301-17.012-63.652.34z"
-        /></svg
-      >Quelle:&nbsp;{{ data.sourceNames[i] }}
-      <!-- <span *ngIf="data.sourceLinks.length > 1">&nbsp;{{ i + 1 }}</span> -->
-    </a>
-  </li>
-</ul>
+                @if (singleCoaster === true) {
+                  <ul
+                    class="flex flex-wrap items-center justify-center"
+                    >
+                    @for (srcLink of data.sourceLinks; track srcLink; let i = $index) {
+                      <li
+                        class="mt-1 xs:max-sm:mt-2 md:max-lg:mt-1 mr-2"
+                        >
+                        <a
+                          [href]="srcLink"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="block rounded-full bg-primary hover:bg-primary-light text-white text-2xs xs:max-sm:text-base md:max-lg:text-base lg:text-sm leading-none pl-1.5 pr-2 xs:max-sm:pr-3 md:max-lg:pr-3 pt-1.5 xs:max-sm:pt-1 md:max-lg:pt-1 lg:pt-0.5 pb-1 ml-1 xs:max-sm:ml-2 md:max-lg:ml-2"
+                          ><svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          xml:space="preserve"
+                          viewBox="-52.965 -55.577 1024 1280"
+                          aria-hidden="true"
+                          class="fill-white inline-block mr-1 h-4 max-h-4"
+                          >
+                          <path
+                            d="M771.021 465.788 823.1 413.71l19.325-19.326c18.411-18.411 34.208-40.485 44.839-64.296 12.379-27.724 19.586-55.811 21.295-86.237 1.468-26.135-2.293-53.468-10.335-78.356-17.884-55.35-56.511-103.12-107.782-130.962C740.475 7.399 681.702.331 626.544 13.628c-41.43 9.988-78.529 32.84-108.469 62.779L403.648 190.834l-49.124 49.124c-28.146 28.146-49.242 60.945-61.237 99.061-14.162 45.001-13.143 96.721 3.066 141.025 4.728 12.922 10.266 25.726 17.029 37.73 6.829 12.121 15.354 23.115 24.065 33.927 17.569 21.804 40.766 40.08 65.371 53.275 21.601 11.585 48.925 5.261 61.471-16.471 11.972-20.735 5.146-49.878-16.471-61.471a191.86 191.86 0 0 1-24.772-15.841l9.154 6.976a189.823 189.823 0 0 1-34.135-33.854l7.164 9.209a186.157 186.157 0 0 1-24.052-41.444l4.649 11.139a186.906 186.906 0 0 1-12.379-46.56l1.543 11.971a188.226 188.226 0 0 1 .179-47.86l-1.6 11.558a187.078 187.078 0 0 1 12.2-45.198l-4.439 10.619a186.288 186.288 0 0 1 23.175-40.302l-6.976 9.154c11.498-14.983 25.603-27.953 38.931-41.281l63.632-63.632 62.222-62.222c12.986-12.986 25.634-26.739 40.14-38.054l-9.209 7.164a186.131 186.131 0 0 1 41.443-24.053l-11.139 4.649a186.943 186.943 0 0 1 46.559-12.38l-11.971 1.543a188.172 188.172 0 0 1 47.859.18l-11.557-1.6a187.078 187.078 0 0 1 45.198 12.2l-10.618-4.439a186.339 186.339 0 0 1 40.302 23.176l-9.154-6.976a189.307 189.307 0 0 1 34.066 33.801l-7.164-9.209a186.134 186.134 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.18 188.18 0 0 1-.179 47.86l1.6-11.558a187.068 187.068 0 0 1-12.201 45.198l4.439-10.618a186.246 186.246 0 0 1-23.175 40.302l6.976-9.154c-13.398 17.461-30.175 32.526-45.701 48.052l-42.036 42.035c-17.317 17.317-17.037 46.489.342 63.649 17.504 17.289 46.295 17.012 63.647-.339z"
+                            />
+                          <path
+                            d="m160.437 450.66-52.077 52.078a352106.45 352106.45 0 0 0-19.326 19.325c-18.411 18.411-34.208 40.484-44.839 64.296-12.378 27.725-19.585 55.811-21.294 86.237-1.468 26.135 2.293 53.469 10.335 78.357 17.884 55.35 56.511 103.118 107.783 130.96 49.967 27.134 108.74 34.202 163.897 20.904 41.429-9.987 78.531-32.839 108.469-62.778l114.427-114.427 49.124-49.124c28.146-28.146 49.241-60.944 61.236-99.06 14.162-45.002 13.143-96.722-3.065-141.026-4.728-12.922-10.266-25.725-17.028-37.73-6.829-12.121-15.354-23.116-24.065-33.927-17.568-21.804-40.767-40.08-65.372-53.274-21.601-11.583-48.924-5.261-61.471 16.471-11.972 20.735-5.146 49.879 16.471 61.471a191.932 191.932 0 0 1 24.773 15.84c-3.051-2.325-6.103-4.65-9.153-6.976a189.823 189.823 0 0 1 34.136 33.853c-2.388-3.07-4.775-6.14-7.164-9.209a186.157 186.157 0 0 1 24.052 41.444l-4.648-11.139a186.955 186.955 0 0 1 12.38 46.559l-1.544-11.971a188.126 188.126 0 0 1-.18 47.859l1.6-11.558a187.053 187.053 0 0 1-12.2 45.198l4.439-10.618a186.288 186.288 0 0 1-23.175 40.302l6.976-9.154c-11.497 14.983-25.603 27.953-38.931 41.281l-63.632 63.633-62.222 62.222c-12.987 12.986-25.633 26.739-40.14 38.054l9.209-7.164a186.157 186.157 0 0 1-41.444 24.052l11.139-4.648a186.955 186.955 0 0 1-46.559 12.38l11.971-1.544a188.172 188.172 0 0 1-47.859-.179l11.557 1.6a187.08 187.08 0 0 1-45.198-12.201l10.618 4.439a186.246 186.246 0 0 1-40.302-23.175l9.154 6.976a189.302 189.302 0 0 1-34.066-33.8l7.164 9.209a186.134 186.134 0 0 1-24.052-41.443l4.649 11.139a186.908 186.908 0 0 1-12.38-46.56l1.544 11.972a188.18 188.18 0 0 1 .179-47.86l-1.6 11.558a187.066 187.066 0 0 1 12.2-45.198l-4.439 10.618a186.28 186.28 0 0 1 23.176-40.303l-6.976 9.154c13.398-17.461 30.175-32.525 45.701-48.052l42.035-42.034c17.317-17.317 17.037-46.489-.341-63.649-17.51-17.289-46.301-17.012-63.652.34z"
+                            /></svg
+                            >Quelle:&nbsp;{{ data.sourceNames[i] }}
+                            <!-- <span *ngIf="data.sourceLinks.length > 1">&nbsp;{{ i + 1 }}</span> -->
+                          </a>
+                        </li>
+                      }
+                    </ul>
+                  }
