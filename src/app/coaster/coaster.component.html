@@ -35,16 +35,17 @@
           >
             <header class="flex items-center justify-between">
               <h2 class="flex flex-col leading-none">
-                <span class="question-title uppercase text-white"
+                <span
+                  class="question-title text-4xl xs:max-sm:text-6xl sm:text-3xl md:max-lg:text-5xl xl:max-2xl:text-4xl lg:text-4xl uppercase text-white"
                   >Frage {{ coasterId }}</span
                 >
                 <span
-                  class="question-divider leading-none text-primary-light -mt-5"
+                  class="question-divider text-3xl xs:max-sm:text-4xl md:max-lg:text-4xl leading-none text-primary-light -mt-5"
                   aria-hidden="true"
                   >...</span
                 >
                 <span
-                  class="question-category leading-none text-primary-light uppercase"
+                  class="question-category text-sm xs:max-sm:text-xl md:max-lg:text-base lg:text-xl xl:max-2xl:text-base leading-none text-primary-light uppercase"
                   >{{ data.category }}</span
                 >
               </h2>
@@ -54,7 +55,9 @@
                 class="logo-badge row-span-3"
               />
             </header>
-            <main class="py-3 xs:max-sm:py-4 md:max-lg:py-2 lg:py-2 text-white">
+            <main
+              class="text-[3.5vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-sm xl:text-base x2l:text-sm 2xl:text-sm 2xl:max-3xl:text-base max-xs:leading-snug xs:max-sm:leading-snug md:max-lg:leading-snug lg:leading-tight xl:leading-normal x2l:leading-tight py-3 xs:max-sm:py-4 md:max-lg:py-2 lg:py-2 text-white"
+            >
               <p [innerHTML]="data.question"></p>
               <ol
                 class="answers mt-0.5 xs:mt-1 xs:max-sm:mt-2 md:max-lg:mt-2 ml-5 xs:max-sm:leading-relaxed md:max-lg:leading-snug"
@@ -77,20 +80,21 @@
               <img
                 src="/assets/wahlquiz-2026-logo-small.png"
                 alt="Wahl-Quiz 2026 Logo"
-                class="logo-badge row-span-3 mr-4"
+                class="logo-badge h-[15vmin] max-h-[15vmin] w-[15vmin] max-w-[15vmin] sm:h-[10vmin] sm:max-h-[10vmin] sm:w-[10vmin] sm:max-w-[10vmin] lg:h-[6.5vmin] lg:max-h-[6.5vmin] lg:w-[6.5vmin] lg:max-w-[6.5vmin] xl:h-[9vmin] xl:max-h-[9vmin] xl:w-[9vmin] xl:max-w-[9vmin] x2l:h-[7vmin] x2l:max-h-[7vmin] x2l:w-[7vmin] x2l:max-w-[7vmin] row-span-3 mr-4"
               />
               <h2 class="flex flex-col leading-none w-full">
                 <span
                   [ngClass]="singleCoaster === true ? '' : ''"
-                  class="answer-title leading-none text-primary uppercase"
+                  class="answer-title text-xl xs:max-sm:text-5xl md:max-lg:text-4xl lg:text-3xl xl:text-4xl x2l:text-3xl 2xl:text-5xl leading-none text-primary uppercase"
                   >Antwort {{ coasterId }}</span
                 >
                 <span
-                  class="answer-divider text-primary -mt-4"
+                  class="answer-divider text-lg xs:max-sm:text-3xl md:max-lg:text-3xl 2xl:max-3xl:text-3xl text-primary -mt-4"
                   aria-hidden="true"
                   >......</span
                 >
-                <span class="answer-letter text-primary uppercase"
+                <span
+                  class="answer-lettertext-base xs:max-sm:text-xl md:max-lg:text-xl lg:text-base xl:max-2xl:text-base 2xl:max-3xl:text-lg leading-none lg:leading-none text-primary uppercase"
                   >Richtig:&nbsp;<span class="font-sans leading-none">{{
                     data.correctAnswer
                   }}</span></span
@@ -98,14 +102,14 @@
               </h2>
             </header>
             <main
-              class="py-2 xs:max-sm:py-4 md:py-3 lg:py-2 2xl:max-3xl:py-2 text-primary"
+              class="text-[3.5vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-[1.25vw] xl:text-base x2l:text-sm max-xs:leading-snug lg:leading-tight xl:leading-snug x2l:leading-tight py-2 xs:max-sm:py-4 md:py-3 lg:py-2 2xl:max-3xl:py-2 text-primary"
             >
               <p [innerHTML]="data.answerText"></p>
             </main>
             <footer
               class="flex items-start justify-start gap-1 xl:mt-1 x2l:mt-0"
             >
-              <h3 class="footer-title text-primary">
+              <h3 class="footer-title text-sm leading-none pt-0.5 text-primary">
                 {{ `Quelle${data.sourceLinks?.length > 1 ? "n" : ""}:` }}
               </h3>
               <ul

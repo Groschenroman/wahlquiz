@@ -2,20 +2,12 @@
   list-style-type: upper-alpha;
 }
 .logo-badge {
-  @apply h-[20vw] max-h-[20vw] w-[20vw] max-w-[20vw];
-  @apply sm:h-[10vw] sm:max-h-[10vw] sm:w-[10vw] sm:max-w-[10vw];
-  @apply lg:h-[7.5vw] lg:max-h-[7.5vw] lg:w-[7.5vw] lg:max-w-[7.5vw];
-  @apply xl:h-[7vw] xl:max-h-[7vw] xl:w-[7vw] xl:max-w-[7vw];
-  @apply x2l:h-[5vw] x2l:max-h-[5vw] x2l:w-[5vw] x2l:max-w-[5vw];
+  @apply h-[20vw] max-h-[20vw] w-[20vw] max-w-[20vw] sm:h-[10vw] sm:max-h-[10vw] sm:w-[10vw] sm:max-w-[10vw] lg:h-[7.5vw] lg:max-h-[7.5vw] lg:w-[7.5vw] lg:max-w-[7.5vw] xl:h-[7vw] xl:max-h-[7vw] xl:w-[7vw] xl:max-w-[7vw] x2l:h-[5vw] x2l:max-h-[5vw] x2l:w-[5vw] x2l:max-w-[5vw];
 }
 
 button.group::before {
   content: "Bierdeckel teilen";
-  @apply absolute top-0 right-0;
-  @apply w-full h-full;
-  @apply pt-1.5;
-  @apply z-10;
-  @apply origin-right translate-x-full transition-all;
+  @apply absolute top-0 right-0 w-full h-full pt-1.5 z-10 origin-right translate-x-full transition-all;
 }
 button.group:hover::before {
   @apply -translate-x-[20%];
@@ -38,44 +30,6 @@ button.group:hover::before {
 }
 
 /* -- Coaster specific styles ---------------------------------- */
-/* -- FRONT ---------- */
-.question-title {
-  @apply text-4xl xs:max-sm:text-6xl sm:text-3xl md:max-lg:text-5xl xl:max-2xl:text-4xl lg:text-4xl;
-}
-.question-divider {
-  @apply text-3xl xs:max-sm:text-4xl md:max-lg:text-4xl;
-}
-.question-category {
-  @apply text-sm xs:max-sm:text-xl md:max-lg:text-base lg:text-xl xl:max-2xl:text-base;
-}
-.coaster__face--front main {
-  @apply text-[3.5vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-sm xl:text-base x2l:text-sm 2xl:text-sm 2xl:max-3xl:text-base;
-  @apply max-xs:leading-snug xs:max-sm:leading-snug md:max-lg:leading-snug lg:leading-tight xl:leading-normal x2l:leading-tight;
-}
-
-/* -- BACK ---------- */
-.coaster__face--back .logo-badge {
-  @apply h-[15vmin] max-h-[15vmin] w-[15vmin] max-w-[15vmin];
-  @apply sm:h-[10vmin] sm:max-h-[10vmin] sm:w-[10vmin] sm:max-w-[10vmin];
-  @apply lg:h-[6.5vmin] lg:max-h-[6.5vmin] lg:w-[6.5vmin] lg:max-w-[6.5vmin];
-  @apply xl:h-[9vmin] xl:max-h-[9vmin] xl:w-[9vmin] xl:max-w-[9vmin];
-  @apply x2l:h-[7vmin] x2l:max-h-[7vmin] x2l:w-[7vmin] x2l:max-w-[7vmin];
-}
-.answer-title {
-  @apply text-xl xs:max-sm:text-5xl md:max-lg:text-4xl lg:text-3xl xl:text-4xl x2l:text-3xl 2xl:text-5xl;
-}
-.answer-divider {
-  @apply text-lg xs:max-sm:text-3xl md:max-lg:text-3xl 2xl:max-3xl:text-3xl;
-}
-.answer-letter {
-  @apply text-base xs:max-sm:text-xl md:max-lg:text-xl lg:text-base xl:max-2xl:text-base 2xl:max-3xl:text-lg leading-none lg:leading-none;
-}
-.coaster__face--back main {
-  @apply text-[3.5vmin] sm:text-xs xs:max-sm:text-base md:max-lg:text-sm lg:text-[1.25vw] xl:text-base x2l:text-sm max-xs:leading-snug lg:leading-tight xl:leading-snug x2l:leading-tight;
-}
-.coaster__face--back footer .footer-title {
-  @apply text-sm leading-none pt-0.5;
-}
 .pill {
   @apply inline-flex border border-primary bg-white text-primary rounded-full text-2xs leading-tight px-1.5 py-0.5 min-w-max cursor-default text-center whitespace-normal flex-wrap;
 }
@@ -99,8 +53,7 @@ button.group:hover::before {
   @apply text-sm xs:max-sm:text-xl sm:text-2xl md:max-lg:text-base lg:text-xl xl:max-2xl:text-base;
 }
 .coaster.single-coaster > .coaster__face--front main {
-  @apply text-[3.25vmin] sm:text-base xs:max-sm:text-base md:max-lg:text-sm lg:text-base;
-  @apply 2xl:max-3xl:text-sm;
+  @apply text-[3.25vmin] sm:text-base xs:max-sm:text-base md:max-lg:text-sm lg:text-lg;
 }
 
 /* -- BACK ---------- */
