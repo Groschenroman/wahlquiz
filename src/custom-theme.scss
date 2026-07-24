@@ -4,6 +4,12 @@
 @use '@angular/material' as mat;
 // Plus imports for other components in your app.
 
+// Include the common styles for Angular Material. We include this here so that you only
+// have to load a single css file for Angular Material in your app.
+// Be sure that you only ever include this mixin once!
+@include mat.core();
+
+
 $quiz-turquoise: (
   50: #eaf3e6,
   100: #8cc9ef,
@@ -38,29 +44,24 @@ $quiz-turquoise: (
   ),
 );
 
-// Include the common styles for Angular Material. We include this here so that you only
-// have to load a single css file for Angular Material in your app.
-// Be sure that you only ever include this mixin once!
-@include mat.core();
-
 // Define the palettes for your theme using the Material Design palettes available in palette.scss
 // (imported above). For each palette, you can optionally specify a default, lighter, and darker
 // hue. Available color palettes: https://material.io/design/color/
-$wahlquiz-primary:  mat.define-palette($quiz-turquoise, 500);
-$wahlquiz-accent: mat.define-palette($quiz-turquoise, A200, A100);
+$wahlquiz-primary:  mat.m2-define-palette($quiz-turquoise, 500);
+$wahlquiz-accent: mat.m2-define-palette($quiz-turquoise, A200, A100);
 
 // The warn palette is optional (defaults to red).
-$wahlquiz-warn: mat.define-palette(mat.$red-palette);
+$wahlquiz-warn: mat.m2-define-palette($quiz-turquoise, 800);
 
 // Create the theme object. A theme consists of configurations for individual
 // theming systems such as "color" or "typography".
-$wahlquiz-theme: mat.define-light-theme((
+$wahlquiz-theme: mat.m2-define-light-theme((
   color: (
     primary: $wahlquiz-primary,
     accent: $wahlquiz-accent,
     warn: $wahlquiz-warn,
   ),
-  typography: mat.define-typography-config(),
+    typography: mat.m2-define-typography-config(),
   density: 0
 ));
 
@@ -68,3 +69,28 @@ $wahlquiz-theme: mat.define-light-theme((
 // Alternatively, you can import and @include the theme mixins for each component
 // that you are using.
 @include mat.all-component-themes($wahlquiz-theme);
+
+$color-config: mat.m2-get-color-config($wahlquiz-theme);
+$primary: mat.get-theme-color($wahlquiz-theme, 'primary', 500);
+$secondary: mat.get-theme-color($wahlquiz-theme, 'accent', 500);
+$light-secondary: mat.get-theme-color($wahlquiz-theme, 'accent', 300);
+$light-primary: mat.get-theme-color($wahlquiz-theme, 'primary', 300);
+
+//PALETTE BASICS
+$light-grey: rgb(228, 228, 228);
+$grey: #252525;
+$secondary-text: #525252;
+$black: rgb(20, 20, 20);
+
+
+:root {
+    --primary: #{$primary};
+    --secondary: #{$secondary};
+    --light-secondary: #{$light-secondary};
+    --light-primary: #{$light-primary};
+    --light-grey: #{$light-grey};
+    --grey: #{$grey};
+    --secondary-text: #{$secondary-text};
+    --black: #{$black};
+}
+

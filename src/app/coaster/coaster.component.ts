@@ -5,13 +5,9 @@ import {
   Input,
   OnDestroy,
   OnInit,
-  ChangeDetectionStrategy
+  ChangeDetectionStrategy,
 } from '@angular/core';
-import {
-  MatDialog,
-  MatDialogModule,
-  MatDialogRef,
-} from '@angular/material/dialog';
+import { MatDialog, MatDialogModule } from '@angular/material/dialog';
 import { ActivatedRoute, Params, Router, RouterLink } from '@angular/router';
 import { Subscription, filter, first, map } from 'rxjs';
 
@@ -21,11 +17,11 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { InfoModalComponent } from '../info-modal/info-modal.component';
 
 @Component({
-    selector: 'app-coaster',
-    templateUrl: './coaster.component.html',
-    styleUrl: './coaster.component.css',
-    changeDetection: ChangeDetectionStrategy.Eager,
-    imports: [CommonModule, MatDialogModule, RouterLink]
+  selector: 'app-coaster',
+  templateUrl: './coaster.component.html',
+  styleUrl: './coaster.component.css',
+  changeDetection: ChangeDetectionStrategy.Eager,
+  imports: [CommonModule, MatDialogModule, RouterLink],
 })
 export class CoasterComponent implements OnDestroy, OnInit {
   @Input()
@@ -34,10 +30,9 @@ export class CoasterComponent implements OnDestroy, OnInit {
     this.data = this.quizService.getCoaster(coasterId);
   }
 
-  coasterId!: number;
-  data!: ICoaster;
-  currentDialog: string | null = null;
-
+  public coasterId!: number;
+  public data!: ICoaster;
+  public currentDialog: string | null = null;
   public showBackSide = false;
   public singleCoaster = false;
 
@@ -48,7 +43,7 @@ export class CoasterComponent implements OnDestroy, OnInit {
     private readonly dialog: MatDialog,
     private readonly domSanitizer: DomSanitizer,
     private readonly router: Router,
-    private readonly quizService: QuizService
+    private readonly quizService: QuizService,
   ) {}
 
   ngOnInit(): void {
@@ -56,7 +51,7 @@ export class CoasterComponent implements OnDestroy, OnInit {
       .pipe(
         first(),
         filter((params: Params) => !!params && !!params['coasterId']),
-        map((params: Params) => parseFloat(params['coasterId']))
+        map((params: Params) => parseFloat(params['coasterId'])),
       )
       .subscribe((coasterId: number) => {
         // If the coaster id is
@@ -88,14 +83,14 @@ export class CoasterComponent implements OnDestroy, OnInit {
   }
 
   @HostListener('window:dialogOpener', ['$event'])
-  private onDialogOpener(event: CustomEvent): void {
+  public onDialogOpener(event: Event): void {
     event.stopImmediatePropagation();
     event.preventDefault();
     if (this.currentDialog) {
       return;
     }
     const openDialog = this.dialog.open(InfoModalComponent, {
-      data: event.detail.category,
+      data: (event as CustomEvent).detail.category,
     });
     this.currentDialog = openDialog.id;
 
