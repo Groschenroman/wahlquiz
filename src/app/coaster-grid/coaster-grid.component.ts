@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 
 import { CoasterComponent } from './../coaster/coaster.component';
 import { ICoaster } from '../interfaces/coaster.interface';
@@ -9,6 +9,7 @@ import { QuizService } from '../services/quiz.service';
     selector: 'app-coaster-grid',
     templateUrl: './coaster-grid.component.html',
     styleUrl: './coaster-grid.component.css',
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [CoasterComponent]
 })
 export class CoasterGridComponent {

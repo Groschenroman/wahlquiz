@@ -5,6 +5,7 @@ import {
   Input,
   OnDestroy,
   OnInit,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import {
   MatDialog,
@@ -23,6 +24,7 @@ import { InfoModalComponent } from '../info-modal/info-modal.component';
     selector: 'app-coaster',
     templateUrl: './coaster.component.html',
     styleUrl: './coaster.component.css',
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [CommonModule, MatDialogModule, RouterLink]
 })
 export class CoasterComponent implements OnDestroy, OnInit {

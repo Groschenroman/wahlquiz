@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component, OnInit, Signal, signal } from '@angular/core';
+import { Component, OnInit, Signal, signal, ChangeDetectionStrategy } from '@angular/core';
 import {
   Event,
   NavigationEnd,
@@ -14,6 +14,7 @@ import { Observable, filter, map, tap } from 'rxjs';
     selector: 'app-root',
     templateUrl: './app.component.html',
     styleUrl: './app.component.css',
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [CommonModule, RouterOutlet, RouterModule]
 })
 export class AppComponent implements OnInit {
