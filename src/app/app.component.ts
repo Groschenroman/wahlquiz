@@ -11,11 +11,10 @@ import { QuizService } from './services/quiz.service';
 import { Observable, filter, map, tap } from 'rxjs';
 
 @Component({
-  selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrl: './app.component.css',
-  imports: [CommonModule, RouterOutlet, RouterModule],
-  standalone: true,
+    selector: 'app-root',
+    templateUrl: './app.component.html',
+    styleUrl: './app.component.css',
+    imports: [CommonModule, RouterOutlet, RouterModule]
 })
 export class AppComponent implements OnInit {
   public sharingResult: Signal<string>;

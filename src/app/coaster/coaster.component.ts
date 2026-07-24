@@ -20,11 +20,10 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { InfoModalComponent } from '../info-modal/info-modal.component';
 
 @Component({
-  selector: 'app-coaster',
-  templateUrl: './coaster.component.html',
-  styleUrl: './coaster.component.css',
-  imports: [CommonModule, MatDialogModule, RouterLink],
-  standalone: true,
+    selector: 'app-coaster',
+    templateUrl: './coaster.component.html',
+    styleUrl: './coaster.component.css',
+    imports: [CommonModule, MatDialogModule, RouterLink]
 })
 export class CoasterComponent implements OnDestroy, OnInit {
   @Input()

@@ -6,11 +6,10 @@ import { ICoaster } from '../interfaces/coaster.interface';
 import { QuizService } from '../services/quiz.service';
 
 @Component({
-  selector: 'app-coaster-grid',
-  templateUrl: './coaster-grid.component.html',
-  styleUrl: './coaster-grid.component.css',
-  imports: [CoasterComponent, CommonModule],
-  standalone: true,
+    selector: 'app-coaster-grid',
+    templateUrl: './coaster-grid.component.html',
+    styleUrl: './coaster-grid.component.css',
+    imports: [CoasterComponent, CommonModule]
 })
 export class CoasterGridComponent {
   coasters: ICoaster[];
