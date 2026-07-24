@@ -15,6 +15,7 @@ module.exports = {
       screens: {
         "2xs": "340px",
         xs: "480px",
+        "x2l": "1440px",
         "3xl": "1920px",
       },
     },

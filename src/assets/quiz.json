@@ -1,63 +1,138 @@
 [
   {
-    "category": "Rente",
-    "question": "Wenn man 45 Jahre lang arbeiten muss, um die volle Rente zu erhalten – wie alt ist man dann im Schnitt, wenn die Rente beginnt?",
-    "answers": ["61", "67", "70", "79"],
-    "correctAnswer": "C",
-    "answerText": "Bisher liegt das Renteneintrittsalter in Deutschland bei 67. Die AfD will als einzige Partei, dass man 45 volle Jahre arbeitet. Für alle, die ein Studium oder eine schulische Aus&shy;bildung absolviert haben, die mal arbeitslos oder in Elternzeit waren, heißt das: Die Rente beginnt im Durchschnitt erst ab 70.* <button onclick='dispatchEvent(new CustomEvent(\"dialogOpener\", { bubbles: true, detail: { \"category\": \"Rente\" }}))' class='cursor-pointer' title='Für weitere Infos hier klicken'>ℹ️</button>",
-    "sourceLinks": [
-      "https://www.focus.de/politik/migration-rente-mieten-sollten-sie-die-afd-waehlen-die-partei-im-faktencheck_id_213103314.html"
-    ],
-    "sourceNames": ["Focus"]
-  },
-  {
     "category": "Steuern",
-    "question": "Mit welcher Partei an der Regierung hätten die Reichen noch mehr Netto vom Brutto?",
-    "answers": ["CDU", "FDP", "AfD"],
-    "correctAnswer": "A, B und C",
-    "answerText": "Tatsächlich würden die Reichen bei allen drei Par&shy;teien besonders profi&shy;tieren – am meisten bei der AfD. Ein Ehepaar mit 2 Kindern, das 300.000€ im Jahr verdient, würde von der AfD ein Steuer&shy;geschenk in Höhe von 42.000€ erhalten. Eine vergleich&shy;bare Familie mit nur 40.000€ Jahres&shy;einkommen hätte nur 20€ mehr.",
-    "sourceLinks": [
-      "https://www.zew.de/fileadmin/FTP/ZEWKurzexpertisen/ZEW_Kurzexpertise2105.pdf"
+    "question": "In Deutschland gibt es eine Steuer, die gesetzlich existiert, aber seit drei Jahrzehnten nicht mehr erhoben wird. Welche?",
+    "answers": [
+      "Tabaksteuer",
+      "Vermögenssteuer",
+      "Glücksspielsteuer",
+      "PKW-Maut"
     ],
-    "sourceNames": ["ZEW"]
-  },
-  {
-    "category": "Landwirtschaft",
-    "question": "Bei den Bauernprotesten fordern Landwirte mehr Unterstützung. Welche Partei will die Subventionen für Landwirtschaft stärken?",
-    "answers": ["Die Grünen", "Die AfD", "Die FDP"],
-    "correctAnswer": "Keine der Parteien",
-    "answerText": "Die AfD hat während der Bauern&shy;pro&shy;teste zwar mehr staat&shy;liche Hilfen für die Land&shy;wirt&shy;schaft gefordert, aber in ihrem Grund&shy;satz&shy;pro&shy;gramm steht das genaue Gegen&shy;teil: \"Die AfD lehnt Sub&shy;ven&shy;tionen generell ab\". Das Kapitel für Land&shy;wirt&shy;schaft lautet: \"We&shy;ni&shy;ger Sub&shy;ven&shy;tionen, mehr Wett&shy;be&shy;werb\".",
-    "sourceLinks": [
-      "https://www.ndr.de/nachrichten/niedersachsen/Agrarpolitik-Wie-widerspruechlich-agiert-die-AfD,afd3118.html"
-    ],
-    "sourceNames": ["NDR"]
-  },
-  {
-    "category": "Steuern",
-    "question": "In Deutschland gibt es eine Steuer, die aber nicht erhoben wird. Welche?",
-    "answers": ["Tabaksteuer", "Vermögenssteuer", "Glücksspielsteuer", "Maut"],
     "correctAnswer": "B",
-    "answerText": "Die Vermögenssteuer galt Jahrzehnte lang, wird aber seit 1997 nicht mehr erhoben - zur Freude der etwa 1 Mio. Millionäre, die bereits ein Drittel des deutschen Ge&shy;samt&shy;ver&shy;mögens bei sich horten. Der Staat verzichtet auf Einnahmen von 20 Milliarden Euro pro Jahr, nur weil die FDP das so will. Und die CDU. Und die AfD.",
+    "answerText": "Die Vermögenssteuer wird seit 1997 nicht mehr erhoben. Dadurch verzichtet der Staat auf jährliche Einnahmen von 30 Mrd. €. Davon profitiert vor allem die Elite: Das reichste 1% der Bevölkerung hortet über 50% des gesamtdeutschen Finanzvermögens. CDU/CSU, FDP und AfD sind grundsätzlich gegen so eine Steuer. Linke und BSW sind dafür. SPD und Grüne haben sie bisher nicht durchgesetzt.",
     "sourceLinks": [
-      "https://www.mdr.de/nachrichten/deutschland/politik/vermoegen-steuer-keine-mehrheit-100.html"
+      "https://www.iwkoeln.de/studien/martin-beznoska-tobias-hentze-erbschaft-und-vermoegensteuer-in-den-wahlprogrammen.html",
+      "https://de.statista.com/infografik/36261/deutsche-nach-finanzvermoegensklassen-verteilung-des-deutschen-vermoegens/"
     ],
-    "sourceNames": ["MDR"]
+    "sourceNames": ["Institut der deutschen Wirtschaft", "Statista"]
+  },
+  {
+    "category": "Rente",
+    "question": "Wer sind die größten Verlierer, wenn ein Teil der Renten am Kapitalmarkt angelegt wird?",
+    "answers": [
+      "Arbeitnehmer in Ostdeutschland",
+      "Arbeitnehmer in Westdeutschland",
+      "Alle Arbeitnehmer",
+      "Niemand"
+    ],
+    "correctAnswer": "A und C",
+    "answerText": "Löhne im Osten sind insgesamt niedriger als im Westen. Mit niedrigeren Eigenbeiträgen zur Aktienrente gibt es auch weniger Zulagen vom Staat. Zudem ist die Rendite generell nicht sicher. Die Bundesregierung (SPD/CDU/CSU) hat die Aktienrente durchgesetzt, auch die AfD unterstützt die Idee. Alle diese Parteien wollen auch, dass länger gearbeitet wird.",
+    "sourceLinks": [
+      "https://www.surplusmagazin.de/aktienrente-kritik-rentenreform-finanzlobby-altersvorsorgereformgesetz/",
+      "https://www.bundestag.de/presse/hib/kurzmeldungen-1127268",
+      "https://index-gute-arbeit.dgb.de/++co++6f8c36b8-747b-11f1-8ebc-b792cdc69622"
+    ],
+    "sourceNames": ["Surplus Magazin", "Deutscher Bundestag", "DGB"]
   },
   {
     "category": "Mieten",
-    "question": "Die Mieten steigen deutschlandweit dramatisch an - und die Politik hat kaum Ideen. Drei Parteien lehnen die Mietpreisbremse ab. Welche?",
+    "question": "Die Mieten steigen dramatisch. Ein einfaches Mittel dagegen ist der Mietendeckel. Doch ohne Erlaubnis der Bundesregierung können Bundesländer diesen nicht anwenden. Zwei Parteien stellen sich dagegen und wollen die Mieten unbegrenzt steigen lassen. Welche?",
+    "answers": ["CDU und AfD", "SPD und CDU", "Grüne und Linke"],
+    "correctAnswer": "A",
+    "answerText": "CDU und AfD lehnen den Mietendeckel ab. Die AfD ist als einzige Partei auch gegen sozialen Wohnungsbau.",
+    "sourceLinks": [
+      "https://www.tagesspiegel.de/berlin/wohnen-spd-startet-anlauf-fur-sogenannten-mietendeckel-15608692.html",
+      "AfD-Bundestagswahlprogramm 2025, Seite 38"
+    ],
+    "sourceNames": ["Tagesspiegel", "AfD-Bundestagswahlprogramm 2025"]
+  },
+  {
+    "category": "Bildung",
+    "question": "Dein Sohn ist 9 Jahre alt und will später mal Arzt werden. Was muss er beachten?",
     "answers": [
-      "FDP, SPD und Grüne",
-      "Union, FDP und AfD",
-      "SPD, Union und FDP",
-      "SPD, Grüne und Linke"
+      "Wenn er sich zum Schluss richtig Mühe gibt und ein 1er Abi macht, klappt das schon irgendwo",
+      "Er muss schon in der Grundschule unter den 5 Besten sein, damit er aufs Gymnasium darf",
+      "Außerhalb Sachsen-Anhalts wird er auch mit dem besten Abitur benachteiligt"
+    ],
+    "correctAnswer": "A",
+    "answerText": "Fürs Medizinstudium braucht man ein extrem gutes Abitur. Wer aus Sachsen-Anhalt kommt, hätte es bei einer AfD-Regierung künftig noch schwerer: Denn von 20 Grundschulkindern dürften nur noch 5 aufs Gymnasium. Zudem sollen Schüler in allen Schulen deutlich härter benotet werden. In der Konkurrenz um Studien- und Ausbildungsplätze würden Schüler aus Sachsen-Anhalt so überall den Kürzeren ziehen.",
+    "sourceLinks": ["AfD-Wahlprogramm Sachsen-Anhalt, Seite 57"],
+    "sourceNames": ["AfD-Wahlprogramm Sachsen-Anhalt"]
+  },
+  {
+    "category": "Mindestlohn",
+    "question": "In Mecklenburg-Vorpommern beträgt der Mindestlohn bei öffentlichen Aufträgen 14,68€ pro Stunde. Das ist…",
+    "answers": ["Zu viel", "Gerade noch ausreichend"],
+    "correctAnswer": "B",
+    "answerText": "Das Tariftreue- und Vergabegesetz in MV regelt, dass bei öffentlichen Aufträgen nach Tarif bezahlt werden muss – oder wenigstens ein Mindestlohn, der leicht über dem bundesweiten liegt. Einheimische Firmen sollen so gegenüber Dumping-Anbietern bevorzugt werden. Für CDU und AfD ist die Antwort dagegen: „Zu viel“. Sie wollen das Gesetz beschneiden oder ganz abschaffen.",
+    "sourceLinks": [
+      "https://www.sueddeutsche.de/politik/wirtschaft-landtag-beschliesst-tariftreuegesetz-kritik-an-lohnvorgaben-dpa.urn-newsml-dpa-com-20090101-231107-99-859359"
+    ],
+    "sourceNames": ["Süddeutsche Zeitung"]
+  },
+  {
+    "category": "Gesundheit",
+    "question": "Wie viele Ärztinnen und Ärzte in Sachsen-Anhalt sind 60 Jahre oder älter?",
+    "answers": ["15%", "22%", "39%"],
+    "correctAnswer": "C",
+    "answerText": "Fast 40% der Ärzteschaft in Sachsen-Anhalt ist 60 oder älter. Gehen diese über 5.000 Ärzte in Rente, wird sich der Ärztemangel weiter verschärfen. Vor allem, wenn auch noch die über 2.000 ausländischen Ärzte wegzögen. Ohne sie wäre eine flächendeckende Versorgung nicht möglich. Doch die AfD sagt ihnen, sie seien „kaum geeignet, unsere Bürger richtig zu behandeln“ - viele werden sich also in andere Bundesländer abwerben lassen.",
+    "sourceLinks": [
+      "https://www.aeksa.de/www/website/PublicNavigation/ueber_uns/ihre_kammer/statistik/",
+      "AfD-Wahlprogramm Sachsen-Anhalt, Seite 152"
+    ],
+    "sourceNames": [
+      "Ärztekammer Sachsen-Anhalt",
+      "AfD-Wahlprogramm Sachsen-Anhalt"
+    ]
+  },
+  {
+    "category": "Schwangerschaft",
+    "question": "In welchen Bundesländern gibt es die meisten Schwangerschaftsabbrüche?",
+    "answers": [
+      "Berlin",
+      "Brandenburg, Mecklenburg-Vorpommern und Sachsen-Anhalt",
+      "Baden-Württemberg"
     ],
     "correctAnswer": "B",
-    "answerText": "Union, FDP und AfD lehnen Mietendeckel und Mietpreisbremse ab. Die AfD ist als einzige Partei auch gegen sozialen Wohnungsbau.",
+    "answerText": "In den ostdeutschen Bundesländern Brandenburg, Mecklenburg-Vorpommern und Sachsen-Anhalt wird etwa 10 Mal häufiger abgetrieben als im Westen. In der DDR war das Recht auf Abtreibung eine Selbstverständlichkeit und die aktuelle Debatte um ihre Strafbarkeit ist für viele Ost-Frauen rückschrittlich. SPD, Linke, BSW und Grüne wollen, dass Abtreibungen nicht mehr strafbar sind, CDU und AfD stellen sich dagegen.",
     "sourceLinks": [
-      "https://www.tagesschau.de/inland/btw21/programmvergleich-wohnungsbau-101.html"
+      "https://www.aerzteblatt.de/news/starkes-ost-west-gefaelle-bei-schwangerschaftsabbruechen-83c918e2-0a6c-4802-9ca5-fceff89225cd"
     ],
-    "sourceNames": ["Tagesschau"]
+    "sourceNames": ["Ärzteblatt"]
+  },
+  {
+    "category": "Schulpflicht",
+    "question": "Eine Abschaffung der Schulpflicht hätte zur Folge, dass…",
+    "answers": [
+      "…die Bildungsungleichheit steigt",
+      "…die Misshandlung von Kindern schwerer nachvollzogen werden kann",
+      "…Kinder geringere soziale Kompetenzen haben"
+    ],
+    "correctAnswer": "A, B und C",
+    "answerText": "Kinder, die keine Schule besuchen, haben es schwerer, in Teams zu arbeiten oder Konflikte zu lösen. Ihr Lernerfolg ist nur noch abhängig von den Fähigkeiten und der Bildung der Eltern. Und: Die Schule als Kontrollinstanz für vernachlässigte oder misshandelte Kinder entfällt. In Sachsen-Anhalt fordert ausschließlich die AfD das Ende der Schulpflicht.",
+    "sourceLinks": [
+      "https://www.sciencedirect.com/science/article/pii/S0047272720301225",
+      "https://www.news4teachers.de/2021/11/hintergruende-zum-urteil-der-verfassungsrichter-warum-schulen-geschlossen-werden-durften/",
+      "https://www.stiftungbildung.org/bildungspflicht-statt-schulzwang/"
+    ],
+    "sourceNames": ["ScienceDirect", "News4Teachers", "Stiftung Bildung"]
+  },
+  {
+    "category": "Regierungshandeln",
+    "question": "Der erste AfD-Bürgermeister wurde im August 2023 in Raguhn-Jeßnitz (Sachsen-Anhalt) gewählt. Welche Steuern und Gebühren hat er seitdem erhöht?",
+    "answers": [
+      "Feuerwehrgebühren",
+      "Friedhofsgebühren",
+      "Gewerbesteuer",
+      "Kita-Gebühren"
+    ],
+    "correctAnswer": "A, B und C",
+    "answerText": "Seit dem Amtsantritt von Hannes Loth wurden verschiedene Gebühren für die Bürgerinnen und Bürger in Raguhn-Jaßnitz erhöht. Loth schlug auch eine Erhöhung der Kita-Gebühren um gleich 60 Prozent vor – der Stadtrat folgte dem aber nicht.",
+    "sourceLinks": [
+      "https://www.sueddeutsche.de/projekte/artikel/politik/afd-hannes-loth-buergermeister-raguhn-jessnitz-e331656/?reduced=true",
+      "https://www.raguhn-jessnitz.de/de/satzungen-ortsrecht.html"
+    ],
+    "sourceNames": ["Süddeutsche Zeitung", "Raguhn-Jeßnitz"]
   },
   {
     "category": "Strafrecht",
@@ -70,66 +145,7 @@
     ],
     "correctAnswer": "Keine",
     "answerText": "Dein Kind erwartet nichts von alledem, denn 12-Jährige sind in Deutschland nicht strafmündig. Es sei denn, die AfD käme mit ihrer Forderung durch, das Strafmündigkeitsalter auf 12 Jahre herabzusenken.",
-    "sourceLinks": [
-      "https://www.das-parlament.de/inland/recht/afd-will-strafmuendigkeit-ab-zwoelf-jahren"
-    ],
-    "sourceNames": ["Das Parlament"]
-  },
-  {
-    "category": "Familie & Beruf",
-    "question": "\"Vereinbarkeit von Familie und Beruf\" sowie \"gleicher Lohn für gleiche Arbeit\" sind…",
-    "answers": [
-      "SED-Leitsätze aus DDR-Zeiten",
-      "Gleichstellungsprinzipien, die sich aus dem Grundgesetz ergeben",
-      "Bekenntnisse aus dem Buch von Annalena Baerbock"
-    ],
-    "correctAnswer": "B",
-    "answerText": "Die Förderung von berufstätigen Müttern und von Lohngleichheit ist Aufgabe von Gleich&shy;stel&shy;lungs&shy;beauf&shy;tragten. Die AfD fordert als einzige Partei deren Ab&shy;schaf&shy;fung und nimmt damit in Kauf, dass Frauen weniger verdienen und sich zwischen Kinder&shy;betreuung oder Lohnarbeit entscheiden müssen.",
-    "sourceLinks": [
-      "https://www.aktion-mensch.de/inklusion/wahlen/bundestagswahl/analyse-der-wahlprogramme/afd-analyse"
-    ],
-    "sourceNames": ["Aktion Mensch"]
-  },
-  {
-    "category": "Regierungshandeln",
-    "question": "Der erste AfD-Bürgermeister wurde im August 2023 in Raguhn-Jeßnitz (Sachsen-Anhalt) gewählt. Was war seine erste Amtshandlung?",
-    "answers": [
-      "Erhöhung der Hundesteuer",
-      "Erhöhung der Grund- und Gewerbesteuer",
-      "Erhöhung der Kita-Gebühren"
-    ],
-    "correctAnswer": "A, B und C",
-    "answerText": "Noch im Wahlkampf hatte Hannes Loth entgegen der AfD-Programme verschiedener Bundesländer versprochen, die Kita-Gebühren zu senken. Nach der Wahl tat er das Gegenteil. Nun zahlen Eltern mehr. Auch weitere Steuern und Gebühren wurden erhöht. Der Grund seien angeblich \"die leeren Kassen\".",
-    "sourceLinks": [
-      "https://www.volksverpetzer.de/aktuelles/afd-versprach-gratis-kitas-teurer/"
-    ],
-    "sourceNames": ["Volksverpetzer"]
-  },
-  {
-    "category": "Mindestlohn",
-    "question": "Im November 2023 stellte die Partei Die Linke im Bundestag einen Antrag auf Erhöhung des Mindestlohns auf 14€. Welche Parteien stimmten dem Antrag zu?",
-    "answers": ["Keine", "AfD und SPD", "Nur die AfD", "Nur die Grünen"],
-    "correctAnswer": "A",
-    "answerText": "Keine Partei hat der Erhöhung des Mindestlohns auf 14€ zugestimmt. Der gesetzliche Mindestlohn liegt aktuell bei 12,41€. Er gilt aber nicht für alle: Langzeit&shy;arbeitslose, Aus&shy;zu&shy;bil&shy;den&shy;de und Selbst&shy;ständige sind davon zum Beispiel ausgeschlossen.* <button onclick='dispatchEvent(new CustomEvent(\"dialogOpener\", { bubbles: true, detail: { \"category\": \"Mindestlohn\" }}))' class='cursor-pointer' title='Für weitere Infos hier klicken'>ℹ️</button>",
-    "sourceLinks": [
-      "https://www.ndr.de/nachrichten/niedersachsen/Wie-steht-die-AfD-zu-Buergergeld-Mindestlohn-und-Jobcenter,afd3144.html"
-    ],
-    "sourceNames": ["NDR"]
-  },
-  {
-    "category": "Hartz IV",
-    "question": "Angenommen Du wirst morgen ar&shy;beits&shy;los und bist auf Bürger&shy;geld angewiesen. Was erwartet Dich, wenn CDU oder AfD regieren würden?",
-    "answers": [
-      "Erhöhung des Bürgergelds um 15%",
-      "Kürzung um 100%, wenn Du einen Job nicht annimmst",
-      "Zwangsvorführung vor dem Amtsarzt"
-    ],
-    "correctAnswer": "B und C",
-    "answerText": "Beide Parteien wollen das Bürger&shy;geld bei Job-Ablehnung nicht bloß für 2 Monate strei&shy;chen (wie die Ampel), sondern für unbe&shy;grenzte Zeit. Wenn Du krank bist, wird Dich die AfD nach 6 Monaten einem Amts&shy;arzt vorführen, der Dich ent&shy;weder zur Arbeit ver&shy;pflich&shy;tet oder zwangs&shy;ver&shy;rentet.",
-    "sourceLinks": [
-      "https://www.bundestag.de/presse/hib/kurzmeldungen-993622",
-      "https://faz.net/aktuell/politik/inland/buergergeld-debatte-welche-plaene-die-cdu-verfolgt-19596856.html"
-    ],
-    "sourceNames": ["Bundestag", "FAZ"]
+    "sourceLinks": ["AfD-Wahlprogramm Sachsen-Anhalt, Seite 85"],
+    "sourceNames": ["AfD-Wahlprogramm Sachsen-Anhalt"]
   }
 ]

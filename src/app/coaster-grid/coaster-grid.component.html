@@ -1,6 +1,6 @@
 <ul
-  class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-5 sm:grid-rows-5 lg:grid-rows-4 xl:grid-rows-3 3xl:grid-rows-2 sm:gap-4"
-  >
+  class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 x2l:grid-cols-4 3xl:grid-cols-5 sm:grid-rows-5 lg:grid-rows-4 x2l:grid-rows-3 3xl:grid-rows-2 sm:gap-4"
+>
   @for (coaster of coasters; track coaster; let i = $index) {
     <li>
       <app-coaster [questionNumber]="i + 1"></app-coaster>
