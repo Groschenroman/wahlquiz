@@ -9,7 +9,7 @@ import { DOCUMENT } from '@angular/common';
 })
 export class QuizService {
   // Share data
-  title = 'Wahl-Quiz 2024';
+  title = 'Wahl-Quiz 2026';
   baseUrl = `https://wahlquiz.app/bierdeckel`;
 
   private sharingResult = signal('');
@@ -40,7 +40,7 @@ export class QuizService {
   public async shareCoaster(coasterId: number): Promise<void> {
     const shareData = {
       title: `${this.title} | Frage ${coasterId.toString()}`,
-      text: `Das Kneipenquiz zum Super-Wahljahr 2024. 10 Fragen rund um Wirtschaft und Soziales zu den Europa- und Kommunalwahlen sowie den Landtagswahlen in Brandenburg, Thüringen und Sachsen.`,
+      text: `Das Kneipenquiz zum Super-Wahljahr 2026. 10 Fragen rund um Wirtschaft und Soziales zu den Europa- und Kommunalwahlen sowie den Landtagswahlen in Brandenburg, Thüringen und Sachsen.`,
       url: `${this.baseUrl}/${coasterId}`,
     };
 
@@ -53,7 +53,7 @@ export class QuizService {
     } else {
       await navigator.clipboard.writeText(shareData.url);
       this.sharingResult.set(
-        `Der Link zum Bierdeckel Nr. ${coasterId} wurde in die Zwischenablage kopiert!`
+        `Der Link zum Bierdeckel Nr. ${coasterId} wurde in die Zwischenablage kopiert!`,
       );
     }
   }

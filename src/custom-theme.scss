@@ -46,19 +46,19 @@ $quiz-turquoise: (
 // Define the palettes for your theme using the Material Design palettes available in palette.scss
 // (imported above). For each palette, you can optionally specify a default, lighter, and darker
 // hue. Available color palettes: https://material.io/design/color/
-$wahlquiz-2024-primary:  mat.define-palette($quiz-turquoise, 500);
-$wahlquiz-2024-accent: mat.define-palette($quiz-turquoise, A200, A100);
+$wahlquiz-primary:  mat.define-palette($quiz-turquoise, 500);
+$wahlquiz-accent: mat.define-palette($quiz-turquoise, A200, A100);
 
 // The warn palette is optional (defaults to red).
-$wahlquiz-2024-warn: mat.define-palette(mat.$red-palette);
+$wahlquiz-warn: mat.define-palette(mat.$red-palette);
 
 // Create the theme object. A theme consists of configurations for individual
 // theming systems such as "color" or "typography".
-$wahlquiz-2024-theme: mat.define-light-theme((
+$wahlquiz-theme: mat.define-light-theme((
   color: (
-    primary: $wahlquiz-2024-primary,
-    accent: $wahlquiz-2024-accent,
-    warn: $wahlquiz-2024-warn,
+    primary: $wahlquiz-primary,
+    accent: $wahlquiz-accent,
+    warn: $wahlquiz-warn,
   ),
   typography: mat.define-typography-config(),
   density: 0
@@ -67,4 +67,4 @@ $wahlquiz-2024-theme: mat.define-light-theme((
 // Include theme styles for core and each component used in your app.
 // Alternatively, you can import and @include the theme mixins for each component
 // that you are using.
-@include mat.all-component-themes($wahlquiz-2024-theme);
+@include mat.all-component-themes($wahlquiz-theme);

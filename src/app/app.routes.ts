@@ -4,14 +4,14 @@ import { CoasterGridComponent } from './coaster-grid/coaster-grid.component';
 import { ImprintComponent } from './imprint/imprint.component';
 
 const resolvedChildATitle: ResolveFn<string> = (
-  data: ActivatedRouteSnapshot
+  data: ActivatedRouteSnapshot,
 ) => {
   if (data?.params?.['coasterId']) {
     return Promise.resolve(
-      `Wahl-Quiz 2024 | Frage ${data.params['coasterId']}`
+      `Wahl-Quiz 2026 | Frage ${data.params['coasterId']}`,
     );
   }
-  return Promise.resolve(`Wahl-Quiz 2024`);
+  return Promise.resolve(`Wahl-Quiz 2026`);
 };
 
 export const routes: Routes = [
@@ -28,7 +28,7 @@ export const routes: Routes = [
   {
     path: 'impressum',
     component: ImprintComponent,
-    title: 'Wahl-Quiz 2024 | Impressum',
+    title: 'Wahl-Quiz 2026 | Impressum',
   },
   { path: '', redirectTo: 'bierdeckel', pathMatch: 'full' },
   // Not found always redirects to the main page

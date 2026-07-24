@@ -2,19 +2,19 @@
   <h1
     class="inline-flex justify-center text-center flex-col uppercase text-primary text-4xl xs:text-5xl sm:text-6xl lg:text-7xl font-black leading-none"
   >
-    <a href="/" target="_self" alt="Zur Wahlquiz 2024 Startseite">
+    <a href="/" target="_self" alt="Zur Wahlquiz 2026 Startseite">
       <span class="inline-flex justify-center items-center">
-        <span class="sr-only select-none">Wahlquiz 2024</span>
+        <span class="sr-only select-none">Wahlquiz 2026</span>
         <span aria-hidden="true">Wahl</span
         ><img
-          src="/assets/wahlquiz-2024-logo-web.png"
-          alt="Wahlquiz 2024 Logo"
+          src="/assets/wahlquiz-2026-logo-web.png"
+          alt="Wahlquiz 2026 Logo"
           id="logo-header"
           class="max-h-16 xs:max-h-[72px] sm:max-h-20 lg:max-h-24 px-2"
         /><span aria-hidden="true">Quiz</span>
       </span>
     </a>
-    <span class="mt-1 ml-3">2024</span>
+    <span class="mt-1 ml-3">2026</span>
   </h1>
   <div
     [ngClass]="sharingResult() !== '' ? 'translate-x-0' : 'translate-x-[100vw]'"
@@ -39,6 +39,6 @@
 <footer
   class="max-h-max p-5 pb-10 flex flex-col justify-center items-center text-center text-sm text-primary"
 >
-  <p>Ein Kneipenquiz zum Wahljahr 2024</p>
+  <p>Ein Kneipenquiz zum Wahljahr 2026</p>
   <a *ngIf="showImprintLink()" routerLink="/impressum">Impressum</a>
 </footer>
