@@ -1,8 +1,8 @@
-import { Inject, Injectable, Signal, signal } from '@angular/core';
+import { Inject, Injectable, Signal, signal, DOCUMENT } from '@angular/core';
 
 import quiz from './../../assets/quiz.json';
 import { ICoaster } from '../interfaces/coaster.interface';
-import { DOCUMENT } from '@angular/common';
+
 
 @Injectable({
   providedIn: 'root',
